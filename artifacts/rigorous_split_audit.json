@@ -1,0 +1,54 @@
+{
+  "source_dataset": "Kaggle SQLiV3 (upstream/datasets/SQLiV3.tsv)",
+  "raw_stats": {
+    "total": 30609,
+    "sqli_pos": 11341,
+    "normal_neg": 19268,
+    "sqli_ratio_pct": 37.05
+  },
+  "deduplication": {
+    "exact_duplicates_found": 14,
+    "normalized_duplicates_found": 85,
+    "conflicting_label_rows_removed": 10,
+    "total_removed": 88,
+    "clean_unique_samples": 30521,
+    "structural_sql_clusters": 25086
+  },
+  "splits": {
+    "train": {
+      "total": 21551,
+      "pct_of_clean": 70.61,
+      "sqli_pos": 7890,
+      "normal_neg": 13661,
+      "sqli_ratio_pct": 36.61,
+      "unique_clusters": 17472
+    },
+    "validation": {
+      "total": 4485,
+      "pct_of_clean": 14.69,
+      "sqli_pos": 1692,
+      "normal_neg": 2793,
+      "sqli_ratio_pct": 37.73,
+      "unique_clusters": 3913
+    },
+    "test": {
+      "total": 4485,
+      "pct_of_clean": 14.69,
+      "sqli_pos": 1692,
+      "normal_neg": 2793,
+      "sqli_ratio_pct": 37.73,
+      "unique_clusters": 3701
+    }
+  },
+  "zero_leakage_verification": {
+    "id_overlap_train_val": 0,
+    "id_overlap_train_test": 0,
+    "id_overlap_val_test": 0,
+    "norm_payload_overlap_train_val": 0,
+    "norm_payload_overlap_train_test": 0,
+    "norm_payload_overlap_val_test": 0,
+    "cluster_overlap_train_val": 0,
+    "cluster_overlap_train_test": 0,
+    "cluster_overlap_val_test": 0
+  }
+}

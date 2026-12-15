@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-11-02T20:57:06.937015",
+  "os": {
+    "system": "Windows",
+    "release": "11",
+    "version": "10.0.26200",
+    "machine": "AMD64"
+  },
+  "python": {
+    "version": "3.13.15",
+    "compiler": "MSC v.1944 64 bit (AMD64)",
+    "implementation": "CPython"
+  },
+  "hardware": {
+    "cpu": {
+      "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+      "cores_physical": 6,
+      "cores_logical": 12,
+      "max_freq_mhz": 2688.0
+    },
+    "ram_total_gb": 15.74,
+    "gpu": {
+      "available": false,
+      "device_count": 0,
+      "device_name": "None"
+    }
+  },
+  "packages": {
+    "torch": "2.15.0+cpu",
+    "transformers": "5.22.1",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  }
+}

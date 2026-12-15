@@ -1,0 +1,7 @@
+model,category,accuracy,precision,recall,f1,tp,tn,fp,fn,inference_ms,training_time,source_page,source_table,notes
+PassiveAggressive,Classical ML,0.9981,0.9994,0.9956,0.9975,,,,,0.0003,0.0005 ms/sample,9,Bảng I,"10-run average, A100 GPU SXM 40GB, char ngram (1-3) TF-IDF"
+LinearSVC,Classical ML,0.9979,0.9996,0.9948,0.9972,,,,,0.0003,0.0039 ms/sample,9,Bảng I,"10-run average, A100 GPU SXM 40GB, char ngram (1-3) TF-IDF"
+LogisticRegression,Classical ML,0.9951,0.9986,0.9881,0.9933,,,,,0.0005,0.0031 ms/sample,9,Bảng I,"10-run average, A100 GPU SXM 40GB, char ngram (1-3) TF-IDF"
+MultinomialNB,Classical ML,0.9209,0.8309,0.9876,0.9024,,,,,0.0005,0.0003 ms/sample,9,Bảng I,"10-run average, A100 GPU SXM 40GB, char ngram (1-3) TF-IDF"
+ELECTRA,Transformer,0.9984,0.9979,0.9978,0.9978,,,,,2.0477,68.7000 ms/sample,9,Bảng III,"Standalone ELECTRA Base discriminator, A100 SXM 40GB"
+Proposed Cascade,Cascaded Ensemble,0.9986,0.9996,0.9966,0.9981,2259.0,3854.0,1.0,8.0,0.0773,68.7000 ms (tổng huấn luyện PAC+ELECTRA theo tác giả),9,Bảng II,"PAC (Stage 1, threshold=-0.3, recall ưu tiên) -> ELECTRA (Stage 2). Effective latency Eq.(9)-(14) ước tính ~0.0988 ms tùy attack ratio"

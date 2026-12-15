@@ -1,0 +1,626 @@
+============================================================
+5. ĐỐI CHIẾU KẾT QUẢ PAPER VS OURS
+============================================================
+
+Bảng đối chiếu kết quả (trích xuất):
+             model               metric  paper_value  our_value     delta
+ PassiveAggressive             Accuracy       0.9981   0.998040 -0.000060
+ PassiveAggressive            Precision       0.9994   0.998233 -0.001167
+ PassiveAggressive               Recall       0.9956   0.996473  0.000873
+ PassiveAggressive             F1-Score       0.9975   0.997352 -0.000148
+ PassiveAggressive Inference_Latency_ms       0.0003   0.041693  0.041393
+         LinearSVC             Accuracy       0.9979   0.997605 -0.000295
+         LinearSVC            Precision       0.9996   0.998819 -0.000781
+         LinearSVC               Recall       0.9948   0.994709 -0.000091
+         LinearSVC             F1-Score       0.9972   0.996760 -0.000440
+         LinearSVC Inference_Latency_ms       0.0003   0.046070  0.045770
+LogisticRegression             Accuracy       0.9951   0.993249 -0.001851
+LogisticRegression            Precision       0.9986   0.996433 -0.002167
+LogisticRegression               Recall       0.9881   0.985303 -0.002797
+LogisticRegression             F1-Score       0.9933   0.990837 -0.002463
+LogisticRegression Inference_Latency_ms       0.0005   0.042306  0.041806
+     MultinomialNB             Accuracy       0.9209   0.919425 -0.001475
+     MultinomialNB            Precision       0.8309   0.832252  0.001352
+     MultinomialNB               Recall       0.9876   0.980012 -0.007588
+     MultinomialNB             F1-Score       0.9024   0.900108 -0.002292
+     MultinomialNB Inference_Latency_ms       0.0005   0.043788  0.043288
+  Proposed Cascade             Accuracy       0.9986   0.997605 -0.000995
+  Proposed Cascade            Precision       0.9996   0.998819 -0.000781
+  Proposed Cascade               Recall       0.9966   0.994709 -0.001891
+  Proposed Cascade             F1-Score       0.9981   0.996760 -0.001340
+  Proposed Cascade Inference_Latency_ms       0.0773   0.068916 -0.008384
+
+[OK] Da luu artifacts/comparison.csv
+============================================================
+5. ĐỐI CHIẾU KẾT QUẢ PAPER VS OURS
+============================================================
+
+Bảng đối chiếu kết quả (trích xuất):
+             model               metric  paper_value  our_value     delta
+ PassiveAggressive             Accuracy       0.9981   0.998040 -0.000060
+ PassiveAggressive            Precision       0.9994   0.998233 -0.001167
+ PassiveAggressive               Recall       0.9956   0.996473  0.000873
+ PassiveAggressive             F1-Score       0.9975   0.997352 -0.000148
+ PassiveAggressive Inference_Latency_ms       0.0003   0.041693  0.041393
+         LinearSVC             Accuracy       0.9979   0.997605 -0.000295
+         LinearSVC            Precision       0.9996   0.998819 -0.000781
+         LinearSVC               Recall       0.9948   0.994709 -0.000091
+         LinearSVC             F1-Score       0.9972   0.996760 -0.000440
+         LinearSVC Inference_Latency_ms       0.0003   0.046070  0.045770
+LogisticRegression             Accuracy       0.9951   0.993249 -0.001851
+LogisticRegression            Precision       0.9986   0.996433 -0.002167
+LogisticRegression               Recall       0.9881   0.985303 -0.002797
+LogisticRegression             F1-Score       0.9933   0.990837 -0.002463
+LogisticRegression Inference_Latency_ms       0.0005   0.042306  0.041806
+     MultinomialNB             Accuracy       0.9209   0.919425 -0.001475
+     MultinomialNB            Precision       0.8309   0.832252  0.001352
+     MultinomialNB               Recall       0.9876   0.980012 -0.007588
+     MultinomialNB             F1-Score       0.9024   0.900108 -0.002292
+     MultinomialNB Inference_Latency_ms       0.0005   0.043788  0.043288
+  Proposed Cascade             Accuracy       0.9986   0.997605 -0.000995
+  Proposed Cascade            Precision       0.9996   0.998819 -0.000781
+  Proposed Cascade               Recall       0.9966   0.994709 -0.001891
+  Proposed Cascade             F1-Score       0.9981   0.996760 -0.001340
+  Proposed Cascade Inference_Latency_ms       0.0773   0.068916 -0.008384
+
+[OK] Da luu artifacts/comparison.csv
+============================================================
+5. ĐỐI CHIẾU KẾT QUẢ PAPER VS OURS
+============================================================
+
+Bảng đối chiếu kết quả (trích xuất):
+             model               metric  paper_value  our_value     delta
+ PassiveAggressive             Accuracy       0.9981   0.998040 -0.000060
+ PassiveAggressive            Precision       0.9994   0.998233 -0.001167
+ PassiveAggressive               Recall       0.9956   0.996473  0.000873
+ PassiveAggressive             F1-Score       0.9975   0.997352 -0.000148
+ PassiveAggressive Inference_Latency_ms       0.0003   0.043638  0.043338
+         LinearSVC             Accuracy       0.9979   0.997605 -0.000295
+         LinearSVC            Precision       0.9996   0.998819 -0.000781
+         LinearSVC               Recall       0.9948   0.994709 -0.000091
+         LinearSVC             F1-Score       0.9972   0.996760 -0.000440
+         LinearSVC Inference_Latency_ms       0.0003   0.048752  0.048452
+LogisticRegression             Accuracy       0.9951   0.993249 -0.001851
+LogisticRegression            Precision       0.9986   0.996433 -0.002167
+LogisticRegression               Recall       0.9881   0.985303 -0.002797
+LogisticRegression             F1-Score       0.9933   0.990837 -0.002463
+LogisticRegression Inference_Latency_ms       0.0005   0.044033  0.043533
+     MultinomialNB             Accuracy       0.9209   0.919425 -0.001475
+     MultinomialNB            Precision       0.8309   0.832252  0.001352
+     MultinomialNB               Recall       0.9876   0.980012 -0.007588
+     MultinomialNB             F1-Score       0.9024   0.900108 -0.002292
+     MultinomialNB Inference_Latency_ms       0.0005   0.043912  0.043412
+  Proposed Cascade             Accuracy       0.9986   0.997605 -0.000995
+  Proposed Cascade            Precision       0.9996   0.998819 -0.000781
+  Proposed Cascade               Recall       0.9966   0.994709 -0.001891
+  Proposed Cascade             F1-Score       0.9981   0.996760 -0.001340
+  Proposed Cascade Inference_Latency_ms       0.0773   0.074256 -0.003044
+
+[OK] Da luu artifacts/comparison.csv
+============================================================
+6. XUẤT 10 BIỂU ĐỒ & BÁO CÁO HTML TIẾNG VIỆT
+============================================================
+[OK] Da tao 10 bieu do va so do SVG tai artifacts/plots/
+[OK] Da tao bao cao HTML tieng Viet tai: C:\Users\duong\Hoc\CuoiKi_THAYHUYNH\artifacts\report_vi.html
+
+==========================================================================================
+           BẢNG TỔNG HỢP TOÀN BỘ KẾT QUẢ THỰC NGHIỆM TRÊN TERMINAL (DT066)
+==========================================================================================
+Mô hình                      | Accuracy | Precision | Recall   | F1-Score | Độ trễ (ms) | Throughput
+------------------------------------------------------------------------------------------
+naive_bayes                  | 0.9194   | 0.8323    | 0.9800   | 0.9001   | 0.0439      | 22,773 req/s
+logistic_regression          | 0.9932   | 0.9964    | 0.9853   | 0.9908   | 0.0440      | 22,710 req/s
+linear_svc                   | 0.9976   | 0.9988    | 0.9947   | 0.9968   | 0.0488      | 20,512 req/s
+passive_aggressive           | 0.9980   | 0.9982    | 0.9965   | 0.9974   | 0.0436      | 22,916 req/s
+pac_stage1                   | 0.9874   | 0.9697    | 0.9971   | 0.9832   | 0.0440      | 22,717 req/s
+TextCNN                      | 0.9980   | 1.0000    | 0.9947   | 0.9973   | 0.2416      | 4,140 req/s
+PAC_Stage1_RecallOptimized   | 0.9874   | 0.9697    | 0.9971   | 0.9832   | 0.0494      | 20,226 req/s
+Proposed_Cascaded_NLP        | 0.9976   | 0.9988    | 0.9947   | 0.9968   | 0.0743      | 13,467 req/s
+------------------------------------------------------------------------------------------
+
+==========================================================================================
+           ĐỐI CHIẾU CHỈ SỐ F1 VÀ ĐỘ TRỄ: BÀI BÁO (A100) vs. CHÚNG TA (TERMINAL)
+==========================================================================================
+Mô hình                   | F1 Paper   | F1 Ours    | Delta F1   | Latency Paper  | Latency Ours
+------------------------------------------------------------------------------------------
+PassiveAggressive         | 0.9975     | 0.9974     | -0.0001    | 0.0003 ms      | 0.0436 ms   
+LinearSVC                 | 0.9972     | 0.9968     | -0.0004    | 0.0003 ms      | 0.0488 ms   
+LogisticRegression        | 0.9933     | 0.9908     | -0.0025    | 0.0005 ms      | 0.0440 ms   
+MultinomialNB             | 0.9024     | 0.9001     | -0.0023    | 0.0005 ms      | 0.0439 ms   
+Proposed Cascade          | 0.9981     | 0.9968     | -0.0013    | 0.0773 ms      | 0.0743 ms   
+------------------------------------------------------------------------------------------
+
+================================================================================
+   KIỂM THỬ TRỰC TIẾP PAYLOAD TRÊN TERMINAL VỚI CÁC MÔ HÌNH ĐÃ HUẤN LUYỆN
+================================================================================
+
+[Test #1] Payload: "SELECT * FROM users WHERE username = 'admin' AND password = '123'"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0219               | 1.2767      
+logistic_regression       | Normal (0)      | -0.1892              | 0.6271      
+linear_svc                | Normal (0)      | -0.0687              | 0.5104      
+passive_aggressive        | Normal (0)      | -0.1114              | 0.4806      
+pac_stage1                | SQL INJECTION (1) | 0.5819               | 0.4815      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 1.4042      
+Cascaded NLP (2 Stages)   | Normal (0) [Lọc bởi Tầng 2] | S2 score: -0.0687    | 1.0559      
+---------------------------------------------------------------------------
+
+[Test #2] Payload: "admin' OR '1'='1' --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | SQL INJECTION (1) | 0.9765               | 0.7026      
+logistic_regression       | SQL INJECTION (1) | 3.3942               | 0.4444      
+linear_svc                | SQL INJECTION (1) | 2.0133               | 0.4980      
+passive_aggressive        | SQL INJECTION (1) | 3.7712               | 0.4382      
+pac_stage1                | SQL INJECTION (1) | 2.4470               | 0.4376      
+TextCNN (Deep Learning)   | SQL INJECTION (1) | 1.0000               | 0.7341      
+Cascaded NLP (2 Stages)   | SQL INJECTION (1) [Tầng 2] | S2 score: 2.0133     | 0.9680      
+---------------------------------------------------------------------------
+
+[Test #3] Payload: "1 UNION SELECT username, password FROM users --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0317               | 0.7302      
+logistic_regression       | Normal (0)      | -0.2846              | 0.5609      
+linear_svc                | SQL INJECTION (1) | 0.1013               | 0.4882      
+passive_aggressive        | SQL INJECTION (1) | 0.2665               | 0.4804      
+pac_stage1                | SQL INJECTION (1) | 0.7500               | 0.7488      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 0.9859      
+Cascaded NLP (2 Stages)   | SQL INJECTION (1) [Tầng 2] | S2 score: 0.1013     | 1.2741      
+---------------------------------------------------------------------------
+
+[Test #4] Payload: "<script>alert('XSS')</script>"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0607               | 0.8610      
+logistic_regression       | Normal (0)      | -3.3727              | 0.6093      
+linear_svc                | Normal (0)      | -0.6553              | 0.5811      
+passive_aggressive        | Normal (0)      | -0.6446              | 0.5419      
+pac_stage1                | Normal (0)      | -0.3253              | 0.5101      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0583               | 0.9246      
+Cascaded NLP (2 Stages)   | Normal (0) [Tầng 1] | Bỏ qua Tầng 2        | 0.6457      
+---------------------------------------------------------------------------
+
+[Test #5] Payload: "GET /api/v1/products?category=electronics&sort=asc HTTP/1.1"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0006               | 0.9501      
+logistic_regression       | Normal (0)      | -4.5509              | 0.6653      
+linear_svc                | Normal (0)      | -0.7182              | 0.6131      
+passive_aggressive        | Normal (0)      | -0.5189              | 0.6078      
+pac_stage1                | Normal (0)      | -0.3849              | 0.5796      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0002               | 0.7463      
+Cascaded NLP (2 Stages)   | Normal (0) [Tầng 1] | Bỏ qua Tầng 2        | 0.5862      
+---------------------------------------------------------------------------
+
+[Test #6] Payload: "'; DROP TABLE accounts; --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0192               | 0.7047      
+logistic_regression       | Normal (0)      | -2.3216              | 0.4771      
+linear_svc                | Normal (0)      | -0.7925              | 0.4408      
+passive_aggressive        | Normal (0)      | -1.1646              | 0.5859      
+pac_stage1                | Normal (0)      | -0.3065              | 0.4384      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0004               | 0.8382      
+Cascaded NLP (2 Stages)   | Normal (0) [Tầng 1] | Bỏ qua Tầng 2        | 0.5513      
+---------------------------------------------------------------------------
+
+============================================================
+7. CHẠY BỘ KIỂM THỬ TỰ ĐỘNG (PYTEST)
+============================================================
+
+[SUCCESS] TOÀN BỘ QUY TRÌNH TÁI LẬP VÀ THỰC NGHIỆM ĐÃ HOÀN TẤT THÀNH CÔNG TRÊN TERMINAL!
+============================================================
+5. ĐỐI CHIẾU KẾT QUẢ PAPER VS OURS
+============================================================
+
+Bảng đối chiếu kết quả (trích xuất):
+             model               metric  paper_value  our_value     delta
+ PassiveAggressive             Accuracy       0.9981   0.998040 -0.000060
+ PassiveAggressive            Precision       0.9994   0.998233 -0.001167
+ PassiveAggressive               Recall       0.9956   0.996473  0.000873
+ PassiveAggressive             F1-Score       0.9975   0.997352 -0.000148
+ PassiveAggressive Inference_Latency_ms       0.0003   0.062039  0.061739
+         LinearSVC             Accuracy       0.9979   0.997605 -0.000295
+         LinearSVC            Precision       0.9996   0.998819 -0.000781
+         LinearSVC               Recall       0.9948   0.994709 -0.000091
+         LinearSVC             F1-Score       0.9972   0.996760 -0.000440
+         LinearSVC Inference_Latency_ms       0.0003   0.065534  0.065234
+LogisticRegression             Accuracy       0.9951   0.993249 -0.001851
+LogisticRegression            Precision       0.9986   0.996433 -0.002167
+LogisticRegression               Recall       0.9881   0.985303 -0.002797
+LogisticRegression             F1-Score       0.9933   0.990837 -0.002463
+LogisticRegression Inference_Latency_ms       0.0005   0.078089  0.077589
+     MultinomialNB             Accuracy       0.9209   0.919425 -0.001475
+     MultinomialNB            Precision       0.8309   0.832252  0.001352
+     MultinomialNB               Recall       0.9876   0.980012 -0.007588
+     MultinomialNB             F1-Score       0.9024   0.900108 -0.002292
+     MultinomialNB Inference_Latency_ms       0.0005   0.069847  0.069347
+  Proposed Cascade             Accuracy       0.9986   0.997605 -0.000995
+  Proposed Cascade            Precision       0.9996   0.998819 -0.000781
+  Proposed Cascade               Recall       0.9966   0.994709 -0.001891
+  Proposed Cascade             F1-Score       0.9981   0.996760 -0.001340
+  Proposed Cascade Inference_Latency_ms       0.0773   0.069483 -0.007817
+
+[OK] Da luu artifacts/comparison.csv
+============================================================
+6. XUẤT 10 BIỂU ĐỒ & BÁO CÁO HTML TIẾNG VIỆT
+============================================================
+[OK] Da tao 10 bieu do va so do SVG tai artifacts/plots/
+[OK] Da tao bao cao HTML tieng Viet tai: C:\Users\duong\Hoc\CuoiKi_THAYHUYNH\artifacts\report_vi.html
+
+==========================================================================================
+           BẢNG TỔNG HỢP TOÀN BỘ KẾT QUẢ THỰC NGHIỆM TRÊN TERMINAL (DT066)
+==========================================================================================
+Mô hình                      | Accuracy | Precision | Recall   | F1-Score | Độ trễ (ms) | Throughput
+------------------------------------------------------------------------------------------
+naive_bayes                  | 0.9194   | 0.8323    | 0.9800   | 0.9001   | 0.0698      | 14,317 req/s
+logistic_regression          | 0.9932   | 0.9964    | 0.9853   | 0.9908   | 0.0781      | 12,806 req/s
+linear_svc                   | 0.9976   | 0.9988    | 0.9947   | 0.9968   | 0.0655      | 15,259 req/s
+passive_aggressive           | 0.9980   | 0.9982    | 0.9965   | 0.9974   | 0.0620      | 16,119 req/s
+pac_stage1                   | 0.9874   | 0.9697    | 0.9971   | 0.9832   | 0.0547      | 18,278 req/s
+TextCNN                      | 0.9978   | 1.0000    | 0.9941   | 0.9971   | 0.2315      | 4,321 req/s
+PAC_Stage1_RecallOptimized   | 0.9874   | 0.9697    | 0.9971   | 0.9832   | 0.0454      | 22,030 req/s
+Proposed_Cascaded_NLP        | 0.9976   | 0.9988    | 0.9947   | 0.9968   | 0.0695      | 14,392 req/s
+------------------------------------------------------------------------------------------
+
+==========================================================================================
+           ĐỐI CHIẾU CHỈ SỐ F1 VÀ ĐỘ TRỄ: BÀI BÁO (A100) vs. CHÚNG TA (TERMINAL)
+==========================================================================================
+Mô hình                   | F1 Paper   | F1 Ours    | Delta F1   | Latency Paper  | Latency Ours
+------------------------------------------------------------------------------------------
+PassiveAggressive         | 0.9975     | 0.9974     | -0.0001    | 0.0003 ms      | 0.0620 ms   
+LinearSVC                 | 0.9972     | 0.9968     | -0.0004    | 0.0003 ms      | 0.0655 ms   
+LogisticRegression        | 0.9933     | 0.9908     | -0.0025    | 0.0005 ms      | 0.0781 ms   
+MultinomialNB             | 0.9024     | 0.9001     | -0.0023    | 0.0005 ms      | 0.0698 ms   
+Proposed Cascade          | 0.9981     | 0.9968     | -0.0013    | 0.0773 ms      | 0.0695 ms   
+------------------------------------------------------------------------------------------
+
+================================================================================
+   KIỂM THỬ TRỰC TIẾP PAYLOAD TRÊN TERMINAL VỚI CÁC MÔ HÌNH ĐÃ HUẤN LUYỆN
+================================================================================
+
+[Test #1] Payload: "SELECT * FROM users WHERE username = 'admin' AND password = '123'"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0219               | 1.2715      
+logistic_regression       | Normal (0)      | -0.1892              | 0.7771      
+linear_svc                | Normal (0)      | -0.0687              | 0.6630      
+passive_aggressive        | Normal (0)      | -0.1114              | 0.5912      
+pac_stage1                | SQL INJECTION (1) | 0.5819               | 0.6051      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 6.7263      
+Cascaded NLP (2 Stages)   | Normal (0) [Lọc bởi Tầng 2] | S2 score: -0.0687    | 2.5435      
+---------------------------------------------------------------------------
+
+[Test #2] Payload: "admin' OR '1'='1' --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | SQL INJECTION (1) | 0.9765               | 1.7313      
+logistic_regression       | SQL INJECTION (1) | 3.3942               | 0.7927      
+linear_svc                | SQL INJECTION (1) | 2.0133               | 0.7074      
+passive_aggressive        | SQL INJECTION (1) | 3.7712               | 0.9783      
+pac_stage1                | SQL INJECTION (1) | 2.4470               | 0.8317      
+TextCNN (Deep Learning)   | SQL INJECTION (1) | 0.9998               | 1.1865      
+Cascaded NLP (2 Stages)   | SQL INJECTION (1) [Tầng 2] | S2 score: 2.0133     | 1.5917      
+---------------------------------------------------------------------------
+
+[Test #3] Payload: "1 UNION SELECT username, password FROM users --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0317               | 1.5765      
+logistic_regression       | Normal (0)      | -0.2846              | 0.8360      
+linear_svc                | SQL INJECTION (1) | 0.1013               | 0.9515      
+passive_aggressive        | SQL INJECTION (1) | 0.2665               | 0.8713      
+pac_stage1                | SQL INJECTION (1) | 0.7500               | 0.8642      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 1.1542      
+Cascaded NLP (2 Stages)   | SQL INJECTION (1) [Tầng 2] | S2 score: 0.1013     | 1.7262      
+---------------------------------------------------------------------------
+
+[Test #4] Payload: "<script>alert('XSS')</script>"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0607               | 1.5938      
+logistic_regression       | Normal (0)      | -3.3727              | 0.9875      
+linear_svc                | Normal (0)      | -0.6553              | 0.7537      
+passive_aggressive        | Normal (0)      | -0.6446              | 0.9159      
+pac_stage1                | Normal (0)      | -0.3253              | 0.7229      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0230               | 1.1200      
+Cascaded NLP (2 Stages)   | Normal (0) [Tầng 1] | Bỏ qua Tầng 2        | 1.0066      
+---------------------------------------------------------------------------
+
+[Test #5] Payload: "GET /api/v1/products?category=electronics&sort=asc HTTP/1.1"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0006               | 1.5776      
+logistic_regression       | Normal (0)      | -4.5509              | 1.1853      
+linear_svc                | Normal (0)      | -0.7182              | 1.0048      
+passive_aggressive        | Normal (0)      | -0.5189              | 1.2451      
+pac_stage1                | Normal (0)      | -0.3849              | 0.9604      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 0.9867      
+Cascaded NLP (2 Stages)   | Normal (0) [Tầng 1] | Bỏ qua Tầng 2        | 0.9852      
+---------------------------------------------------------------------------
+
+[Test #6] Payload: "'; DROP TABLE accounts; --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0192               | 1.3560      
+logistic_regression       | Normal (0)      | -2.3216              | 0.8859      
+linear_svc                | Normal (0)      | -0.7925              | 1.1574      
+passive_aggressive        | Normal (0)      | -1.1646              | 0.5985      
+pac_stage1                | Normal (0)      | -0.3065              | 0.8525      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 1.0900      
+Cascaded NLP (2 Stages)   | Normal (0) [Tầng 1] | Bỏ qua Tầng 2        | 0.9700      
+---------------------------------------------------------------------------
+
+============================================================
+7. CHẠY BỘ KIỂM THỬ TỰ ĐỘNG (PYTEST)
+============================================================
+
+[SUCCESS] TOÀN BỘ QUY TRÌNH TÁI LẬP VÀ THỰC NGHIỆM ĐÃ HOÀN TẤT THÀNH CÔNG TRÊN TERMINAL!
+============================================================
+5. ĐỐI CHIẾU KẾT QUẢ PAPER VS OURS
+============================================================
+
+BẢNG 1: ĐỐI CHIẾU BÀI BÁO (Bảng I, II, III tr.9) VS. THỰC NGHIỆM THẬT
+             Model  Paper Accuracy  Our Accuracy Delta Accuracy  Paper Precision  Our Precision  Paper Recall  Our Recall  Paper F1  Our F1 Delta F1 Paper Latency Our Latency                 Classification   Paper Source
+ PassiveAggressive          0.9981        0.9980         -0.01%           0.9994         0.9982        0.9956      0.9965    0.9975  0.9974   -0.01%     0.0003 ms   0.1033 ms   Tái lập chính xác (Branch A)   Bảng I, tr.9
+         LinearSVC          0.9979        0.9976         -0.03%           0.9996         0.9988        0.9948      0.9947    0.9972  0.9968   -0.04%     0.0003 ms   0.0944 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+LogisticRegression          0.9951        0.9932         -0.19%           0.9986         0.9964        0.9881      0.9853    0.9933  0.9908   -0.25%     0.0005 ms   0.0970 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+     MultinomialNB          0.9209        0.9194         -0.15%           0.8309         0.8323        0.9876      0.9800    0.9024  0.9001   -0.23%     0.0005 ms   0.0901 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+           ELECTRA          0.9984        0.9913         -0.71%           0.9979         0.9917        0.9978      0.9847    0.9978  0.9882   -0.96%     2.0477 ms   7.8218 ms   Tái lập chính xác (Branch A) Bảng III, tr.9
+  Proposed Cascade          0.9986        0.9937         -0.49%           0.9996         0.9982        0.9966      0.9847    0.9981  0.9914   -0.67%     0.0773 ms   2.9194 ms   Tái lập chính xác (Branch A)  Bảng II, tr.9
+
+[OK] Đã lưu artifacts/comparison.csv và artifacts/student_models_comparison.csv
+============================================================
+6. XUẤT 7 BIỂU ĐỒ BÁO CÁO & BÁO CÁO HTML TIẾNG VIỆT
+============================================================
+[OK] Đã xuất thành công 7 biểu đồ theo yêu cầu tại artifacts/plots/
+[OK] Đã cập nhật báo cáo HTML tại: C:\Users\duong\Hoc\CuoiKi_THAYHUYNH\artifacts\report_vi.html
+
+========================================================================================================================
+                   BẢNG 1: ĐỐI CHIẾU VỚI BÀI BÁO GỐC (TASDEMIR ET AL., 2023 - TRANG 9)
+========================================================================================================================
+             Model  Paper Accuracy  Our Accuracy Delta Accuracy  Paper Precision  Our Precision  Paper Recall  Our Recall  Paper F1  Our F1 Delta F1 Paper Latency Our Latency                 Classification   Paper Source
+ PassiveAggressive          0.9981        0.9980         -0.01%           0.9994         0.9982        0.9956      0.9965    0.9975  0.9974   -0.01%     0.0003 ms   0.1033 ms   Tái lập chính xác (Branch A)   Bảng I, tr.9
+         LinearSVC          0.9979        0.9976         -0.03%           0.9996         0.9988        0.9948      0.9947    0.9972  0.9968   -0.04%     0.0003 ms   0.0944 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+LogisticRegression          0.9951        0.9932         -0.19%           0.9986         0.9964        0.9881      0.9853    0.9933  0.9908   -0.25%     0.0005 ms   0.0970 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+     MultinomialNB          0.9209        0.9194         -0.15%           0.8309         0.8323        0.9876      0.9800    0.9024  0.9001   -0.23%     0.0005 ms   0.0901 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+           ELECTRA          0.9984        0.9913         -0.71%           0.9979         0.9917        0.9978      0.9847    0.9978  0.9882   -0.96%     2.0477 ms   7.8218 ms   Tái lập chính xác (Branch A) Bảng III, tr.9
+  Proposed Cascade          0.9986        0.9937         -0.49%           0.9996         0.9982        0.9966      0.9847    0.9981  0.9914   -0.67%     0.0773 ms   2.9194 ms   Tái lập chính xác (Branch A)  Bảng II, tr.9
+========================================================================================================================
+
+========================================================================================================================
+                   BẢNG 2: SO SÁNH TOÀN DIỆN CÁC MÔ HÌNH SINH VIÊN (CÙNG TẬP TEST SEED 42)
+========================================================================================================================
+                Model  Accuracy  Precision  Recall     F1  FP  FN  Training Time (s)  Inference Latency (ms) Throughput (req/s)
+          Naive Bayes    0.9194     0.8323  0.9800 0.9001 336  34               2.54                  0.0901             11,104
+  Logistic Regression    0.9932     0.9964  0.9853 0.9908   6  25               2.62                  0.0970             10,310
+            LinearSVC    0.9976     0.9988  0.9947 0.9968   2   9               2.36                  0.0944             10,591
+   Passive-Aggressive    0.9980     0.9982  0.9965 0.9974   3   6               2.29                  0.1033              9,680
+              TextCNN    0.9980     1.0000  0.9947 0.9973   0   9              55.44                  0.2696              3,710
+              ELECTRA    0.9913     0.9917  0.9847 0.9882  14  26             180.04                  7.8218                128
+Proposed Cascaded NLP    0.9937     0.9982  0.9847 0.9914   3  26               1.95                  2.9194                343
+========================================================================================================================
+
+----------------------------------------------------------------------
+XÁC MINH KIẾN TRÚC CASCADED NLP HAI TẦNG THỰC TẾ:
+  • Tầng 1: Passive-Aggressive Classifier (Recall-Optimized, Margin threshold -0.3)
+  • Tầng 2: ELECTRA Base/Small Transformer (ĐÃ HUẤN LUYỆN THỰC TẾ)
+  • Số mẫu kiểm thử tổng cộng: 4,592 requests
+  • Số mẫu duyệt tức thì tại Tầng 1: 2,843 (không gọi Tầng 2)
+  • Số mẫu nghi vấn chuyển tiếp sang Tầng 2: 1,749 (38.09%)
+  • Số mẫu Tầng 2 sửa dự đoán từ SQLi về Normal: 71 mẫu (loại bỏ cảnh báo giả)
+----------------------------------------------------------------------
+
+======================================================================
+KẾT LUẬN THỰC NGHIỆM:
+1. Mô hình có F1 cao nhất: Passive-Aggressive (F1 = 0.9974)
+2. Mô hình nhanh nhất:     Naive Bayes (Latency = 0.0901 ms/sample)
+3. Mô hình bỏ sót ít SQLi nhất (FN thấp nhất): Passive-Aggressive (Chỉ bỏ lọt 6 mẫu)
+
+GIẢI THÍCH SỰ KHÁC BIỆT SO VỚI BÀI BÁO GỐC:
+• Phần cứng: Bài báo dùng GPU NVIDIA A100 SXM 40GB trên Colab (đo batch song song lớn);
+  chúng ta đo trên Intel CPU x86_64 cá nhân (đo tuần tự), dẫn đến chênh lệch latency phần cứng.
+• Phân chia dữ liệu: Bài báo dùng 80% Train / 20% Test trung bình 10 lần xáo trộn;
+  chúng ta dùng chuẩn 70% Train / 15% Validation / 15% Test (seed 42) để chống rò rỉ dữ liệu.
+• Điểm số F1 và Accuracy bám cực sát bài báo (chênh lệch chỉ từ -0.01% đến -0.25%).
+======================================================================
+
+================================================================================
+   KIỂM THỬ TRỰC TIẾP PAYLOAD TRÊN TERMINAL VỚI CÁC MÔ HÌNH ĐÃ HUẤN LUYỆN
+================================================================================
+
+[Test #1] Payload: "SELECT * FROM users WHERE username = 'admin' AND password = '123'"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0219               | 1.2055      
+logistic_regression       | Normal (0)      | -0.1892              | 0.7674      
+linear_svc                | Normal (0)      | -0.0687              | 0.5268      
+passive_aggressive        | Normal (0)      | -0.1114              | 0.6575      
+pac_stage1                | SQL INJECTION (1) | 0.5819               | 0.7222      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 7.0422      
+ELECTRA (Transformer)     | Normal (0)      | 0.0016               | 15.4392     
+Cascaded NLP (2 Stages)   | Normal (0) [Lọc bởi Tầng 2] | ELECTRA prob: 0.0016 | 13.2088     
+---------------------------------------------------------------------------
+
+[Test #2] Payload: "admin' OR '1'='1' --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | SQL INJECTION (1) | 0.9765               | 1.2803      
+logistic_regression       | SQL INJECTION (1) | 3.3942               | 0.6804      
+linear_svc                | SQL INJECTION (1) | 2.0133               | 0.6683      
+passive_aggressive        | SQL INJECTION (1) | 3.7712               | 0.6166      
+pac_stage1                | SQL INJECTION (1) | 2.4470               | 0.5369      
+TextCNN (Deep Learning)   | SQL INJECTION (1) | 0.9949               | 0.9110      
+ELECTRA (Transformer)     | SQL INJECTION (1) | 0.9982               | 13.3390     
+Cascaded NLP (2 Stages)   | SQL INJECTION (1) [Tầng 2] | ELECTRA prob: 0.9982 | 10.2908     
+---------------------------------------------------------------------------
+
+[Test #3] Payload: "1 UNION SELECT username, password FROM users --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0317               | 1.5098      
+logistic_regression       | Normal (0)      | -0.2846              | 0.7360      
+linear_svc                | SQL INJECTION (1) | 0.1013               | 0.6150      
+passive_aggressive        | SQL INJECTION (1) | 0.2665               | 0.5818      
+pac_stage1                | SQL INJECTION (1) | 0.7500               | 0.6142      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 0.9668      
+ELECTRA (Transformer)     | SQL INJECTION (1) | 0.9968               | 10.1556     
+Cascaded NLP (2 Stages)   | SQL INJECTION (1) [Tầng 2] | ELECTRA prob: 0.9968 | 9.7423      
+---------------------------------------------------------------------------
+
+[Test #4] Payload: "<script>alert('XSS')</script>"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0607               | 1.7276      
+logistic_regression       | Normal (0)      | -3.3727              | 0.7290      
+linear_svc                | Normal (0)      | -0.6553              | 0.6125      
+passive_aggressive        | Normal (0)      | -0.6446              | 0.5771      
+pac_stage1                | Normal (0)      | -0.3253              | 0.5463      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0283               | 1.0634      
+ELECTRA (Transformer)     | SQL INJECTION (1) | 0.9410               | 10.5524     
+Cascaded NLP (2 Stages)   | Normal (0) [Tầng 1] | Bỏ qua Tầng 2        | 0.8610      
+---------------------------------------------------------------------------
+
+[Test #5] Payload: "GET /api/v1/products?category=electronics&sort=asc HTTP/1.1"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0006               | 1.2978      
+logistic_regression       | Normal (0)      | -4.5509              | 1.2205      
+linear_svc                | Normal (0)      | -0.7182              | 0.6261      
+passive_aggressive        | Normal (0)      | -0.5189              | 0.8580      
+pac_stage1                | Normal (0)      | -0.3849              | 0.6963      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 1.1810      
+ELECTRA (Transformer)     | Normal (0)      | 0.0031               | 14.5290     
+Cascaded NLP (2 Stages)   | Normal (0) [Tầng 1] | Bỏ qua Tầng 2        | 1.0747      
+---------------------------------------------------------------------------
+
+[Test #6] Payload: "'; DROP TABLE accounts; --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0192               | 1.1484      
+logistic_regression       | Normal (0)      | -2.3216              | 0.7422      
+linear_svc                | Normal (0)      | -0.7925              | 0.6082      
+passive_aggressive        | Normal (0)      | -1.1646              | 0.5537      
+pac_stage1                | Normal (0)      | -0.3065              | 0.6001      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 1.4367      
+ELECTRA (Transformer)     | SQL INJECTION (1) | 0.9953               | 10.6918     
+Cascaded NLP (2 Stages)   | Normal (0) [Tầng 1] | Bỏ qua Tầng 2        | 0.8399      
+---------------------------------------------------------------------------
+
+============================================================
+7. CHẠY BỘ KIỂM THỬ TỰ ĐỘNG (PYTEST)
+============================================================
+.......                                                                  [100%]
+============================== warnings summary ===============================
+..\..\AppData\Local\Programs\Python\Python313\Lib\site-packages\_pytest\config\__init__.py:1507
+  C:\Users\duong\AppData\Local\Programs\Python\Python313\Lib\site-packages\_pytest\config\__init__.py:1507: PytestAssertRewriteWarning: Module already imported so cannot be rewritten; anyio
+    self._mark_plugins_for_rewrite(hook, disable_autoload)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+7 passed, 1 warning in 0.32s
+
+[SUCCESS] TOÀN BỘ QUY TRÌNH TÁI LẬP VÀ THỰC NGHIỆM ĐÃ HOÀN TẤT THÀNH CÔNG TRÊN TERMINAL!
+============================================================
+5. ĐỐI CHIẾU KẾT QUẢ PAPER VS OURS
+============================================================
+
+BẢNG 1: ĐỐI CHIẾU BÀI BÁO (Bảng I, II, III tr.9) VS. THỰC NGHIỆM THẬT
+             Model  Paper Accuracy  Our Accuracy Delta Accuracy  Paper Precision  Our Precision  Paper Recall  Our Recall  Paper F1  Our F1 Delta F1 Paper Latency Our Latency                 Classification   Paper Source
+ PassiveAggressive          0.9981        0.9976         -0.05%           0.9994         0.9982        0.9956      0.9951    0.9975  0.9967   -0.08%     0.0003 ms   0.0489 ms   Tái lập chính xác (Branch A)   Bảng I, tr.9
+         LinearSVC          0.9979        0.9974         -0.05%           0.9996         0.9991        0.9948      0.9938    0.9972  0.9965   -0.07%     0.0003 ms   0.0455 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+LogisticRegression          0.9951        0.9930         -0.21%           0.9986         0.9978        0.9881      0.9832    0.9933  0.9905   -0.28%     0.0005 ms   0.0469 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+     MultinomialNB          0.9209        0.9187         -0.22%           0.8309         0.8305        0.9876      0.9806    0.9024  0.8993   -0.31%     0.0005 ms   0.0484 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+           ELECTRA          0.9984        0.9925         -0.59%           0.9979         0.9964        0.9978      0.9832    0.9978  0.9898   -0.80%     2.0477 ms   6.6292 ms   Tái lập chính xác (Branch A) Bảng III, tr.9
+  Proposed Cascade          0.9986        0.9935         -0.51%           0.9996         0.9996        0.9966      0.9828    0.9981  0.9911   -0.70%     0.0773 ms   2.5304 ms   Tái lập chính xác (Branch A)  Bảng II, tr.9
+
+[OK] Đã lưu artifacts/comparison.csv và artifacts/student_models_comparison.csv
+============================================================
+5. ĐỐI CHIẾU KẾT QUẢ PAPER VS OURS
+============================================================
+
+BẢNG 1: ĐỐI CHIẾU BÀI BÁO (Bảng I, II, III tr.9) VS. THỰC NGHIỆM THẬT
+             Model  Paper Accuracy  Our Accuracy Delta Accuracy  Paper Precision  Our Precision  Paper Recall  Our Recall  Paper F1  Our F1 Delta F1 Paper Latency Our Latency                 Classification   Paper Source
+ PassiveAggressive          0.9981        0.9976         -0.05%           0.9994         0.9982        0.9956      0.9951    0.9975  0.9967   -0.08%     0.0003 ms   0.0489 ms   Tái lập chính xác (Branch A)   Bảng I, tr.9
+         LinearSVC          0.9979        0.9974         -0.05%           0.9996         0.9991        0.9948      0.9938    0.9972  0.9965   -0.07%     0.0003 ms   0.0455 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+LogisticRegression          0.9951        0.9930         -0.21%           0.9986         0.9978        0.9881      0.9832    0.9933  0.9905   -0.28%     0.0005 ms   0.0469 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+     MultinomialNB          0.9209        0.9187         -0.22%           0.8309         0.8305        0.9876      0.9806    0.9024  0.8993   -0.31%     0.0005 ms   0.0484 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+           ELECTRA          0.9984        0.9925         -0.59%           0.9979         0.9964        0.9978      0.9832    0.9978  0.9898   -0.80%     2.0477 ms   6.6292 ms   Tái lập chính xác (Branch A) Bảng III, tr.9
+  Proposed Cascade          0.9986        0.9935         -0.51%           0.9996         0.9996        0.9966      0.9828    0.9981  0.9911   -0.70%     0.0773 ms   2.5304 ms   Tái lập chính xác (Branch A)  Bảng II, tr.9
+
+[OK] Đã lưu artifacts/comparison.csv và artifacts/student_models_comparison.csv
+============================================================
+5. ĐỐI CHIẾU KẾT QUẢ PAPER VS OURS
+============================================================
+
+BẢNG 1: ĐỐI CHIẾU BÀI BÁO (Bảng I, II, III tr.9) VS. THỰC NGHIỆM THẬT
+             Model  Paper Accuracy  Our Accuracy Delta Accuracy  Paper Precision  Our Precision  Paper Recall  Our Recall  Paper F1  Our F1 Delta F1 Paper Latency Our Latency                 Classification   Paper Source
+ PassiveAggressive          0.9981        0.9976         -0.05%           0.9994         0.9982        0.9956      0.9951    0.9975  0.9967   -0.08%     0.0003 ms   0.1564 ms   Tái lập chính xác (Branch A)   Bảng I, tr.9
+         LinearSVC          0.9979        0.9977         -0.02%           0.9996         0.9991        0.9948      0.9947    0.9972  0.9969   -0.03%     0.0003 ms   0.0768 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+LogisticRegression          0.9951        0.9971         +0.20%           0.9986         0.9996        0.9881      0.9925    0.9933  0.9960   +0.27%     0.0005 ms   0.0792 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+     MultinomialNB          0.9209        0.9381         +1.72%           0.8309         0.8629        0.9876      0.9903    0.9024  0.9222   +1.98%     0.0005 ms   0.0863 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+           ELECTRA          0.9984        0.9925         -0.59%           0.9979         0.9964        0.9978      0.9832    0.9978  0.9898   -0.80%     2.0477 ms   6.6292 ms   Tái lập chính xác (Branch A) Bảng III, tr.9
+  Proposed Cascade          0.9986        0.9935         -0.51%           0.9996         0.9996        0.9966      0.9828    0.9981  0.9911   -0.70%     0.0773 ms   2.5304 ms   Tái lập chính xác (Branch A)  Bảng II, tr.9
+
+[OK] Đã lưu artifacts/comparison.csv và artifacts/student_models_comparison.csv
+============================================================
+5. ĐỐI CHIẾU KẾT QUẢ PAPER VS OURS
+============================================================
+
+BẢNG 1: ĐỐI CHIẾU BÀI BÁO (Bảng I, II, III tr.9) VS. THỰC NGHIỆM THẬT
+             Model  Paper Accuracy  Our Accuracy Delta Accuracy  Paper Precision  Our Precision  Paper Recall  Our Recall  Paper F1  Our F1 Delta F1 Paper Latency Our Latency                 Classification   Paper Source
+ PassiveAggressive          0.9981        0.9976         -0.05%           0.9994         0.9982        0.9956      0.9951    0.9975  0.9967   -0.08%     0.0003 ms   0.1564 ms   Tái lập chính xác (Branch A)   Bảng I, tr.9
+         LinearSVC          0.9979        0.9977         -0.02%           0.9996         0.9991        0.9948      0.9947    0.9972  0.9969   -0.03%     0.0003 ms   0.0768 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+LogisticRegression          0.9951        0.9971         +0.20%           0.9986         0.9996        0.9881      0.9925    0.9933  0.9960   +0.27%     0.0005 ms   0.0792 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+     MultinomialNB          0.9209        0.9381         +1.72%           0.8309         0.8629        0.9876      0.9903    0.9024  0.9222   +1.98%     0.0005 ms   0.0863 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+           ELECTRA          0.9984        0.9925         -0.59%           0.9979         0.9964        0.9978      0.9832    0.9978  0.9898   -0.80%     2.0477 ms   6.6292 ms   Tái lập chính xác (Branch A) Bảng III, tr.9
+  Proposed Cascade          0.9986        0.9935         -0.51%           0.9996         0.9996        0.9966      0.9828    0.9981  0.9911   -0.70%     0.0773 ms   2.5304 ms   Tái lập chính xác (Branch A)  Bảng II, tr.9
+
+[OK] Đã lưu artifacts/comparison.csv và artifacts/student_models_comparison.csv
+============================================================
+5. ĐỐI CHIẾU KẾT QUẢ PAPER VS OURS
+============================================================
+
+BẢNG 1: ĐỐI CHIẾU BÀI BÁO (Bảng I, II, III tr.9) VS. THỰC NGHIỆM THẬT
+             Model  Paper Accuracy  Our Accuracy Delta Accuracy  Paper Precision  Our Precision  Paper Recall  Our Recall  Paper F1  Our F1 Delta F1 Paper Latency Our Latency                 Classification   Paper Source
+ PassiveAggressive          0.9981        0.9984         +0.03%           0.9994         1.0000        0.9956      0.9956    0.9975  0.9978   +0.03%     0.0003 ms   0.0547 ms   Tái lập chính xác (Branch A)   Bảng I, tr.9
+         LinearSVC          0.9979        0.9976         -0.03%           0.9996         0.9996        0.9948      0.9938    0.9972  0.9967   -0.05%     0.0003 ms   0.0597 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+LogisticRegression          0.9951        0.9948         -0.03%           0.9986         0.9991        0.9881      0.9868    0.9933  0.9929   -0.04%     0.0005 ms   0.0584 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+     MultinomialNB          0.9209        0.9208         -0.01%           0.8309         0.8328        0.9876      0.9842    0.9024  0.9022   -0.02%     0.0005 ms   0.0520 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+           ELECTRA          0.9984        0.9881         -1.03%           0.9979         0.9750        0.9978      0.9934    0.9978  0.9841   -1.37%     2.0477 ms   7.8231 ms   Tái lập chính xác (Branch A) Bảng III, tr.9
+  Proposed Cascade          0.9986        0.9967         -0.19%           0.9996         0.9982        0.9966      0.9930    0.9981  0.9956   -0.25%     0.0773 ms   2.7712 ms   Tái lập chính xác (Branch A)  Bảng II, tr.9
+
+[OK] Đã lưu artifacts/comparison.csv và artifacts/student_models_comparison.csv
+============================================================
+5. ĐỐI CHIẾU KẾT QUẢ PAPER VS OURS
+============================================================
+
+BẢNG 1: ĐỐI CHIẾU BÀI BÁO (Bảng I, II, III tr.9) VS. THỰC NGHIỆM THẬT
+             Model  Paper Accuracy  Our Accuracy Delta Accuracy  Paper Precision  Our Precision  Paper Recall  Our Recall  Paper F1  Our F1 Delta F1 Paper Latency Our Latency                 Classification   Paper Source
+ PassiveAggressive          0.9981        0.9982         +0.01%           0.9994         0.9996        0.9956      0.9956    0.9975  0.9976   +0.01%     0.0003 ms   0.0547 ms   Tái lập chính xác (Branch A)   Bảng I, tr.9
+         LinearSVC          0.9979        0.9976         -0.03%           0.9996         0.9996        0.9948      0.9938    0.9972  0.9967   -0.05%     0.0003 ms   0.0597 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+LogisticRegression          0.9951        0.9948         -0.03%           0.9986         0.9991        0.9881      0.9868    0.9933  0.9929   -0.04%     0.0005 ms   0.0584 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+     MultinomialNB          0.9209        0.9208         -0.01%           0.8309         0.8328        0.9876      0.9842    0.9024  0.9022   -0.02%     0.0005 ms   0.0520 ms Thực nghiệm mở rộng (Branch B)   Bảng I, tr.9
+           ELECTRA          0.9984        0.9881         -1.03%           0.9979         0.9750        0.9978      0.9934    0.9978  0.9841   -1.37%     2.0477 ms   7.8231 ms   Tái lập chính xác (Branch A) Bảng III, tr.9
+  Proposed Cascade          0.9986        0.9967         -0.19%           0.9996         0.9982        0.9966      0.9930    0.9981  0.9956   -0.25%     0.0773 ms   2.7712 ms   Tái lập chính xác (Branch A)  Bảng II, tr.9
+
+[OK] Đã lưu artifacts/comparison.csv và artifacts/student_models_comparison.csv

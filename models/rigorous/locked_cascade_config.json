@@ -1,0 +1,29 @@
+{
+  "locked_thresholds": {
+    "TextCNN_CNN": 0.13,
+    "BiLSTM_Imbalanced": 0.175,
+    "SE_TextCNN": 0.215,
+    "MinGRU_2024": 0.27,
+    "ModernBERT_RoPE_2024": 0.06,
+    "Logistic_Regression": 0.375,
+    "Passive_Aggressive": 0.085,
+    "Modified_Huber_Linear": 0.34,
+    "LightGBM_GBDT": 0.055,
+    "Proposed_3Stage_Cascade": 0.195
+  },
+  "cascade_config": {
+    "s1_low": 0.02,
+    "s1_high": 0.75,
+    "w1": 0.55,
+    "w2": 0.45,
+    "s2_low": 0.22,
+    "s2_high": 0.68,
+    "locked_threshold": 0.195,
+    "s1_resolved_count": 4334,
+    "s1_resolved_pct": 96.63,
+    "s2_resolved_count": 148,
+    "s2_resolved_pct": 3.3,
+    "s3_forwarded_count": 3,
+    "s3_forwarded_pct": 0.07
+  }
+}

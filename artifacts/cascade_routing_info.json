@@ -1,0 +1,19 @@
+{
+  "total_test_samples": 6122,
+  "benign_passed_direct_stage1": 3799,
+  "suspicious_forwarded_to_stage2": 2323,
+  "stage2_forward_rate_pct": 37.95,
+  "stage2_corrected_samples": 62,
+  "stage2_architecture": "ELECTRA Base/Small Transformer",
+  "is_real_electra": true,
+  "stage1_tp": 2267,
+  "stage1_fp": 56,
+  "stage1_fn": 6,
+  "stage1_tn": 3793,
+  "cascade_tp": 2257,
+  "cascade_fp": 4,
+  "cascade_fn": 16,
+  "cascade_tn": 3845,
+  "stage1_inf_ms_per_sample": 0.049684,
+  "cascade_inf_ms_per_sample": 2.771184
+}

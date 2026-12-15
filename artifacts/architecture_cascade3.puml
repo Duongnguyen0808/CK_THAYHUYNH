@@ -1,0 +1,41 @@
+@startuml
+title KIẾN TRÚC ĐỀ XUẤT: CASCADE NLP 3 TẦNG ĐA NHÁNH & KHÓA NGƯỠNG VALIDATION
+left to right direction
+skinparam shadowing false
+skinparam roundcorner 12
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 12
+skinparam ArrowThickness 1.8
+
+rectangle "ĐẦU VÀO TRUY VẤN\n(SQL / HTTP Payload)\nURL-Decode & Chuẩn hóa" as INPUT #F8FAFC
+
+package "NHÁNH 1 — ĐẶC TRƯNG CỤM KÝ TỰ (SIÊU TỐC)" #EFF6FF {
+  rectangle "TẦNG 1: Modified-Huber Linear\n• TF-IDF Char (1–4 gram)\n• Hiệu chuẩn Sigmoid (94.5K params)\n• Xuất xác suất P₁ (~0.005 ms/mẫu)" as S1 #DBEAFE
+}
+
+package "NHÁNH 2 — BIỂU DIỄN CHUỖI HỌC SÂU (KÍCH HOẠT CÓ ĐIỀU KIỆN)" #FFFBEB {
+  rectangle "Mã hóa chuỗi ký tự (L=200)\nChỉ chạy khi P₁ ∈ (0.02, 0.75)" as EMB #FEF3C7
+  rectangle "TẦNG 2: SE-TextCNN (O(L))\n• Multi-scale Conv1D (k=2,3,4,5)\n• Squeeze-and-Excitation Attention\n• Hợp nhất mềm: P₁₂ = 0.55·P₁ + 0.45·P₂\n• 113.8K params" as S2 #DCFCE7
+  rectangle "TẦNG 3: ModernBERT-RoPE (2024)\n• Subword Patch + RoPE Attention\n• GeGLU FFN + Pre-RMSNorm\n• Hợp nhất 3 tầng:\n  P₁₂₃ = 0.50·P₁ + 0.30·P₂ + 0.20·P₃\n• 106.0K params" as S3 #F3E8FF
+}
+
+package "HỢP NHẤT & QUYẾT ĐỊNH" #FFF1F2 {
+  rectangle "KHÓA NGƯỠNG VALIDATION\n• Tầng 1 duyệt sớm: 96.63%\n• Tầng 2 giải quyết: 3.30%\n• Tầng 3 xử lý ca biên: 0.07%\n------------------------\nNgưỡng khóa từ Validation:\nτ* = 0.195 → Nhãn 0 (Normal) / 1 (SQLi)" as OUT #FFE4E6
+}
+
+rectangle "CHỐNG RÒ RỈ QUY TRÌNH\n1. Khử trùng & Gom 25,086 cụm SQL (0% rò rỉ)\n2. Tối ưu ngưỡng CHỈ trên Validation\n3. Đóng băng τ* sang Test & Tập ngoài thứ 2" as GUARD #F1F5F9
+
+INPUT -[#1D4ED8]-> S1 : "Nhánh N-gram (100%)"
+INPUT -[#B45309]-> EMB : "Nhánh Chuỗi"
+
+S1 -[#15803D]-> OUT : "Rõ ràng — Duyệt sớm (96.63%)"
+S1 -[#DC2626]-> S2 : "Nghi vấn P₁ ∈ (0.02, 0.75)"
+EMB -[#D97706]-> S2 : "Tensor chuỗi"
+EMB -[#9333EA]-> S3 : "Tensor chuỗi (khi cần)"
+
+S2 -[#15803D]-> OUT : "P₁₂ rõ ràng (3.30%)"
+S2 -[#9333EA]-> S3 : "Ca khó P₁₂ ∈ (0.22, 0.68) [0.07%]"
+S3 -[#9333EA]-> OUT : "P₁₂₃"
+GUARD -[#0F766E]-> OUT : "Khóa cứng τ*"
+
+@enduml

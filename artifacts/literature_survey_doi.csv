@@ -1,0 +1,15 @@
+year,authors,short_label,title,venue,doi,doi_verified,method,dataset,reported_acc_pct,reported_f1_pct,limitations
+2016,"Kar, Panigrahi & Sundararajan (2016)","Kar 2016
+(TokenGraph+SVM)",SQLiGoT: Detecting SQL injection attacks using graph of tokens and SVM,"Computers & Security (Elsevier, Vol. 60)",10.1016/j.cose.2016.04.005,True,Đồ thị Token (SQLiGoT) + SVM,Tập truy vấn SQL thực nghiệm (PHP/MySQL),98.15,96.86,Trích xuất đồ thị token thủ công chậm; không khóa ngưỡng độc lập trên Validation.
+2021,Adem Tekerek (2021),"Tekerek 2021
+(CNN 2D)",A novel architecture for web-based attack detection using convolutional neural network,"Computers & Security (Elsevier, Vol. 100, 102096)",10.1016/j.cose.2020.102096,True,Ma trận ký tự HTTP + Mạng tích chập CNN,CSIC 2010v2 HTTP Dataset,97.07,97.51,CNN đơn tầng thiếu ngữ cảnh xa; thiếu kiểm định thống kê ghép cặp.
+2022,Sureda Riera et al. (2022),"Riera 2022
+(LightGBM/CatBoost)",A new multi-label dataset for Web attacks CAPEC classification using machine learning techniques,"Computers & Security (Elsevier, Vol. 120, 102788)",10.1016/j.cose.2022.102788,True,Đa pha (Multi-phase) + LightGBM / CatBoost,SR-BH 2020 (CAPEC-66 SQLi & Web Attacks),96.4,95.8,Mã hóa trung bình ASCII làm mất thứ tự cú pháp SQLi che giấu.
+2023,Crespo-Martínez et al. (2023),"Crespo 2023
+(LogReg/MLP)",SQL injection attack detection in network flow data,"Computers & Security (Elsevier, Vol. 127, 103093)",10.1016/j.cose.2023.103093,True,"Logistic Regression, Random Forest, MLP",DOROTHEA SQLi Network Flow Dataset,97.3,97.1,"Chỉ đọc siêu dữ liệu luồng mạng (NetFlow), mù nội dung câu lệnh SQL."
+2023,Tasdemir et al. (2023),"Tasdemir 2023
+(2-Stage PAC+ELECTRA)",An Investigation of ML Algorithms for High-bandwidth SQLi Detection (Cascaded NLP),IEEE 36th Int. System-on-Chip Conf. (SOCC),10.1109/SOCC58585.2023.10256777,True,Cascade 2 Tầng: PAC (Char N-gram) -> ELECTRA,"Kaggle SQLiV3 (30,609 mẫu)",99.67,99.56,"Đẩy 37.95% mẫu lên ELECTRA gây nghẽn CPU; chia ngẫu nhiên dễ rò rỉ mẫu tương đồng, thiếu khóa ngưỡng Val & Bootstrap CI."
+2025,"Fathi, Barakat & Rezk (2025)","Fathi 2025
+(Deep LSTM)",An effective SQL injection detection model using LSTM for imbalanced datasets,"Computers & Security (Elsevier, Vol. 153, 104391)",10.1016/j.cose.2025.104391,True,Mạng học sâu tuần tự LSTM xử lý lệch nhãn,Kaggle Imbalanced SQL Injection Dataset,99.25,99.18,Chạy tuần tự LSTM trên 100% truy vấn gây trễ cao; không kiểm thử chéo tập ngoài.
+2025,"Blefari, Cosentino & Pironti (2025)","Blefari 2025
+(CyberRAG BERT)",CyberRAG: An agentic RAG cyber attack classification and reporting tool,"Future Generation Computer Systems (Vol. 176, 108186)",10.1016/j.future.2025.108186,True,Fine-tuned BERT/RoBERTa + Agentic RAG,"Web Attack Payloads (SQLi, XSS, SSTI)",94.92,94.8,"Phụ thuộc Transformer + LLM nặng, không đáp ứng thời gian thực trên CPU."

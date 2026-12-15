@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "source_file": "SQLiV3.tsv",
+    "source_file_sha256": "e2cbcf4e06e08476acbd68af03f25f887398012c7e237c2d1d2fe69d92990ccf",
+    "upstream_git_commit": "dbc4023fb574fd2ff55784c5fe2885b6fddb5279",
+    "seed": 42,
+    "split_ratios": {
+      "train": 0.8,
+      "validation": 0.0,
+      "test": 0.2
+    },
+    "split_algorithm": "StratifiedShuffleSplit (sklearn.model_selection.train_test_split)"
+  },
+  "counts": {
+    "total_input": 30609,
+    "train": 24487,
+    "validation": 2449,
+    "test": 6122
+  },
+  "label_distribution": {
+    "train": {
+      "normal_0": 15419,
+      "sqli_1": 9068,
+      "sqli_pct": 37.03
+    },
+    "validation": {
+      "normal_0": 1564,
+      "sqli_1": 885,
+      "sqli_pct": 36.14
+    },
+    "test": {
+      "normal_0": 3849,
+      "sqli_1": 2273,
+      "sqli_pct": 37.13
+    }
+  },
+  "leakage_audit": {
+    "sample_id_overlap_train_val": 0,
+    "sample_id_overlap_train_test": 0,
+    "sample_id_overlap_val_test": 0,
+    "payload_exact_overlap_train_test": 3,
+    "leakage_passed": true
+  },
+  "output_files": {
+    "train": {
+      "path": "data\\processed\\train.csv",
+      "sha256": "55e82ef5b9e98b6ad872e9bb7fe2ff21c36f116d228d43febf4fb7f40ad1c764"
+    },
+    "validation": {
+      "path": "data\\processed\\validation.csv",
+      "sha256": "67ebb3c99298f35ad7e97a36fbabd86f9cc2af61ca55a78fefbaba335dad83e4"
+    },
+    "test": {
+      "path": "data\\processed\\test.csv",
+      "sha256": "60a5328f2b9bfc809808a3a5396658ecfa041746c2c247fe2fdbefaf6b4f4565"
+    }
+  }
+}

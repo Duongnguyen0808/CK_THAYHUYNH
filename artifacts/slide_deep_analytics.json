@@ -1,0 +1,275 @@
+{
+  "ece_test": 0.0025,
+  "brier_test": 0.0011,
+  "confusion_ours": {
+    "tn": 2792,
+    "fp": 1,
+    "fn": 4,
+    "tp": 1688,
+    "specificity": 0.9996,
+    "precision": 0.9994,
+    "recall": 0.9976
+  },
+  "confusion_pac": {
+    "tn": 2785,
+    "fp": 8,
+    "fn": 4,
+    "tp": 1688
+  },
+  "seed_stability": [
+    {
+      "seed": 11,
+      "tau_star": 0.195,
+      "test_acc": 0.9989,
+      "test_f1": 0.9985,
+      "auroc": 0.9998,
+      "auprc": 0.9998
+    },
+    {
+      "seed": 22,
+      "tau_star": 0.195,
+      "test_acc": 0.9989,
+      "test_f1": 0.9985,
+      "auroc": 0.9999,
+      "auprc": 0.9998
+    },
+    {
+      "seed": 33,
+      "tau_star": 0.195,
+      "test_acc": 0.9989,
+      "test_f1": 0.9985,
+      "auroc": 0.9997,
+      "auprc": 0.9997
+    }
+  ],
+  "length_bins_test": [
+    {
+      "bin": "1–30 ký tự",
+      "n": 1143,
+      "acc": 0.9973753280839895,
+      "auroc": 0.9966136460389334,
+      "auprc": 0.9868966994668924
+    },
+    {
+      "bin": "31–60 ký tự",
+      "n": 1272,
+      "acc": 0.9984276729559748,
+      "auroc": 0.9999969120553359,
+      "auprc": 0.9999919520988926
+    },
+    {
+      "bin": "61–100 ký tự",
+      "n": 971,
+      "acc": 1.0,
+      "auroc": 1.0,
+      "auprc": 1.0
+    },
+    {
+      "bin": "101–180 ký tự",
+      "n": 730,
+      "acc": 1.0,
+      "auroc": 1.0,
+      "auprc": 0.9999999999999999
+    },
+    {
+      "bin": ">180 ký tự",
+      "n": 369,
+      "acc": 1.0,
+      "auroc": 1.0,
+      "auprc": 1.0
+    }
+  ],
+  "paired_bayesian_holm": [
+    {
+      "baseline": "Passive-Aggr.",
+      "dauc_mean": -0.0028,
+      "dauc_low": -0.0207,
+      "dauc_high": 0.0151,
+      "dacc_mean": 0.1561,
+      "dacc_low": 0.0112,
+      "dacc_high": 0.3009,
+      "win_only_ours": 9,
+      "win_only_base": 2,
+      "perm_p": 0.0584,
+      "bayes_prob_superior_pct": 97.2,
+      "bayes_prob_rope_pct": 2.0,
+      "holm_adj_p": 0.5256
+    },
+    {
+      "baseline": "ModernBERT-RoPE",
+      "dauc_mean": 0.036,
+      "dauc_low": -0.0234,
+      "dauc_high": 0.0955,
+      "dacc_mean": 0.1338,
+      "dacc_low": -0.0044,
+      "dacc_high": 0.2719,
+      "win_only_ours": 8,
+      "win_only_base": 2,
+      "perm_p": 0.1108,
+      "bayes_prob_superior_pct": 95.1,
+      "bayes_prob_rope_pct": 3.7,
+      "holm_adj_p": 0.7756
+    },
+    {
+      "baseline": "MinGRU (2024)",
+      "dauc_mean": 0.0278,
+      "dauc_low": -0.0266,
+      "dauc_high": 0.0822,
+      "dacc_mean": 0.1338,
+      "dacc_low": -0.0044,
+      "dacc_high": 0.2719,
+      "win_only_ours": 8,
+      "win_only_base": 2,
+      "perm_p": 0.1166,
+      "bayes_prob_superior_pct": 94.8,
+      "bayes_prob_rope_pct": 3.9,
+      "holm_adj_p": 0.7756
+    },
+    {
+      "baseline": "LogisticRegr.",
+      "dauc_mean": 0.0194,
+      "dauc_low": -0.0033,
+      "dauc_high": 0.0421,
+      "dacc_mean": 0.1115,
+      "dacc_low": 0.0138,
+      "dacc_high": 0.2091,
+      "win_only_ours": 5,
+      "win_only_base": 0,
+      "perm_p": 0.0609,
+      "bayes_prob_superior_pct": 97.9,
+      "bayes_prob_rope_pct": 1.8,
+      "holm_adj_p": 0.5256
+    },
+    {
+      "baseline": "BiLSTM (2025)",
+      "dauc_mean": 0.04,
+      "dauc_low": -0.0344,
+      "dauc_high": 0.1144,
+      "dacc_mean": 0.0892,
+      "dacc_low": -0.0344,
+      "dacc_high": 0.2128,
+      "win_only_ours": 6,
+      "win_only_base": 2,
+      "perm_p": 0.2909,
+      "bayes_prob_superior_pct": 86.5,
+      "bayes_prob_rope_pct": 9.2,
+      "holm_adj_p": 1.0
+    },
+    {
+      "baseline": "TextCNN (2021)",
+      "dauc_mean": 0.0168,
+      "dauc_low": -0.0269,
+      "dauc_high": 0.0605,
+      "dacc_mean": 0.0669,
+      "dacc_low": -0.0487,
+      "dacc_high": 0.1825,
+      "win_only_ours": 5,
+      "win_only_base": 2,
+      "perm_p": 0.4415,
+      "bayes_prob_superior_pct": 77.8,
+      "bayes_prob_rope_pct": 15.1,
+      "holm_adj_p": 1.0
+    },
+    {
+      "baseline": "LightGBM",
+      "dauc_mean": 0.0036,
+      "dauc_low": -0.0145,
+      "dauc_high": 0.0218,
+      "dacc_mean": 0.0669,
+      "dacc_low": -0.0487,
+      "dacc_high": 0.1825,
+      "win_only_ours": 5,
+      "win_only_base": 2,
+      "perm_p": 0.4574,
+      "bayes_prob_superior_pct": 77.9,
+      "bayes_prob_rope_pct": 14.5,
+      "holm_adj_p": 1.0
+    },
+    {
+      "baseline": "SE-TextCNN",
+      "dauc_mean": 0.029,
+      "dauc_low": -0.0172,
+      "dauc_high": 0.0751,
+      "dacc_mean": 0.0446,
+      "dacc_low": -0.0624,
+      "dacc_high": 0.1516,
+      "win_only_ours": 4,
+      "win_only_base": 2,
+      "perm_p": 0.6933,
+      "bayes_prob_superior_pct": 67.2,
+      "bayes_prob_rope_pct": 21.1,
+      "holm_adj_p": 1.0
+    },
+    {
+      "baseline": "Modified-Huber",
+      "dauc_mean": 0.0001,
+      "dauc_low": -0.0001,
+      "dauc_high": 0.0003,
+      "dacc_mean": 0.0223,
+      "dacc_low": -0.0214,
+      "dacc_high": 0.066,
+      "win_only_ours": 1,
+      "win_only_base": 0,
+      "perm_p": 1.0,
+      "bayes_prob_superior_pct": 45.7,
+      "bayes_prob_rope_pct": 48.7,
+      "holm_adj_p": 1.0
+    }
+  ],
+  "ablation": [
+    {
+      "variant": "Chỉ Nhánh Chuỗi Tầng 3\n(ModernBERT-RoPE)",
+      "test_f1_pct": 99.6741
+    },
+    {
+      "variant": "Chỉ Nhánh Chuỗi Tầng 2\n(SE-TextCNN)",
+      "test_f1_pct": 99.7927
+    },
+    {
+      "variant": "Bỏ Hợp nhất mềm\n(Ghi đè cứng Tầng 2)",
+      "test_f1_pct": 99.852
+    },
+    {
+      "variant": "Chỉ Nhánh N-gram Tầng 1\n(Modified-Huber)",
+      "test_f1_pct": 99.8225
+    },
+    {
+      "variant": "ĐẦY ĐỦ: Cascade 3 Tầng\n+ Hợp nhất mềm (Ours)",
+      "test_f1_pct": 99.8521
+    }
+  ],
+  "xai_occlusion": {
+    "payload": "SELECT * FROM users WHERE username = 'admin' OR 1 = 1 --",
+    "base_prob": 0.4999,
+    "tokens": [
+      "SELECT",
+      "*",
+      "FROM",
+      "users",
+      "WHERE",
+      "username",
+      "=",
+      "'admin'",
+      "OR",
+      "1",
+      "=",
+      "1",
+      "--"
+    ],
+    "delta_p": [
+      0.0008,
+      0.0003,
+      -0.0001,
+      0.0026,
+      0.0022,
+      0.0006,
+      0.0015,
+      0.0064,
+      0.0039,
+      0.0034,
+      0.0078,
+      0.0065,
+      0.0132
+    ]
+  }
+}

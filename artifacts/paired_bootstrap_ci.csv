@@ -1,0 +1,10 @@
+comparison,baseline,delta_f1_pct,f1_ci95_low_pct,f1_ci95_high_pct,delta_acc_pct,acc_ci95_low_pct,acc_ci95_high_pct,delta_auprc_pct,win_only_ours,win_only_baseline,bootstrap_p_value,mcnemar_p_value,statistically_significant_95
+Proposed 3-Stage vs. Modified_Huber_Linear,Modified_Huber_Linear,0.0296,0.0,0.091,0.0223,0.0,0.0669,0.0002,1,0,0.753,1.0,False
+Proposed 3-Stage vs. SE_TextCNN,SE_TextCNN,0.0594,-0.0606,0.207,0.0446,-0.0446,0.1561,0.0352,4,2,0.337,0.6875,False
+Proposed 3-Stage vs. LightGBM_GBDT,LightGBM_GBDT,0.0887,-0.0593,0.2461,0.0669,-0.0446,0.1789,0.0053,5,2,0.295,0.453125,False
+Proposed 3-Stage vs. TextCNN_CNN,TextCNN_CNN,0.0888,-0.057,0.2415,0.0669,-0.0446,0.1784,0.0198,5,2,0.262,0.453125,False
+Proposed 3-Stage vs. BiLSTM_Imbalanced,BiLSTM_Imbalanced,0.1185,-0.0299,0.2938,0.0892,-0.0223,0.223,0.0364,6,2,0.139,0.289062,False
+Proposed 3-Stage vs. Logistic_Regression,Logistic_Regression,0.1483,0.0298,0.2952,0.1115,0.0223,0.223,0.0255,5,0,0.006,0.0625,True
+Proposed 3-Stage vs. MinGRU_2024,MinGRU_2024,0.1777,0.0001,0.3619,0.1338,0.0,0.2676,0.0313,8,2,0.043,0.109375,True
+Proposed 3-Stage vs. ModernBERT_RoPE_2024,ModernBERT_RoPE_2024,0.178,0.0006,0.3627,0.1338,0.0,0.2676,0.0378,8,2,0.024,0.109375,True
+Proposed 3-Stage vs. Passive_Aggressive,Passive_Aggressive,0.2063,0.0293,0.4135,0.1561,0.0223,0.3122,-0.0021,9,2,0.028,0.06543,True

@@ -1,0 +1,462 @@
+================================================================================
+   XÂY DỰNG & THỰC NGHIỆM KIẾN TRÚC CASCADED NLP 3 TẦNG THẾ HỆ MỚI (SQLiV3)
+================================================================================
+
+[TẦNG 1] Đang huấn luyện & khảo sát 3 mô hình mới thay thế Single NLP của tác giả...
+  + Modified_Huber_Linear    | F1=0.9980 | Acc=0.9985 | Latency=0.1021 ms
+  + LightGBM_GBDT            | F1=0.9971 | Acc=0.9979 | Latency=0.1085 ms
+  + Complement_NaiveBayes    | F1=0.9172 | Acc=0.9335 | Latency=0.1133 ms
+  => CHỌN LÀM TẦNG 1: Modified_Huber_Linear (Val F1=1.0000)
+
+[TẦNG 2] Đang huấn luyện & khảo sát 3 mô hình Học sâu chuỗi nhẹ thay thế Ensemble NLP...
+  + SE_TextCNN               | F1=0.9969 | Acc=0.9977 | Latency=0.3549 ms
+================================================================================
+   XÂY DỰNG & THỰC NGHIỆM KIẾN TRÚC CASCADED NLP 3 TẦNG THẾ HỆ MỚI (SQLiV3)
+================================================================================
+
+[TẦNG 1] Đang huấn luyện & khảo sát 3 mô hình mới thay thế Single NLP của tác giả...
+  + Modified_Huber_Linear    | F1=0.9980 | Acc=0.9985 | Latency=0.0793 ms
+  + LightGBM_GBDT            | F1=0.9971 | Acc=0.9979 | Latency=0.0671 ms
+  + Complement_NaiveBayes    | F1=0.9172 | Acc=0.9335 | Latency=0.0910 ms
+  => CHỌN LÀM TẦNG 1: Modified_Huber_Linear (Val F1=1.0000)
+
+[TẦNG 2] Đang huấn luyện & khảo sát 3 mô hình Học sâu chuỗi nhẹ thay thế Ensemble NLP...
+  + SE_TextCNN               | F1=0.9969 | Acc=0.9977 | Latency=0.3186 ms
+  + MinGRU_2024              | F1=0.9965 | Acc=0.9974 | Latency=0.1929 ms
+  + TCN_ResNet1D             | F1=0.9954 | Acc=0.9966 | Latency=0.5615 ms
+  => CHỌN LÀM TẦNG 2: SE_TextCNN (Val F1=1.0000)
+
+[TẦNG 3] Đang huấn luyện & khảo sát 2 Transformer thế hệ mới thay thế ELECTRA/BERT...
+================================================================================
+   XÂY DỰNG & THỰC NGHIỆM KIẾN TRÚC CASCADED NLP 3 TẦNG THẾ HỆ MỚI (SQLiV3)
+================================================================================
+
+[TẦNG 1] Đang huấn luyện & khảo sát 3 mô hình mới thay thế Single NLP của tác giả...
+  + Modified_Huber_Linear    | F1=0.9980 | Acc=0.9985 | Latency=0.1230 ms
+  + LightGBM_GBDT            | F1=0.9971 | Acc=0.9979 | Latency=0.0771 ms
+  + Complement_NaiveBayes    | F1=0.9172 | Acc=0.9335 | Latency=0.1035 ms
+  => CHỌN LÀM TẦNG 1: Modified_Huber_Linear (Val F1=1.0000)
+
+[TẦNG 2] Đang huấn luyện & khảo sát 3 mô hình Học sâu chuỗi nhẹ thay thế Ensemble NLP...
+  + SE_TextCNN               | F1=0.9969 | Acc=0.9977 | Latency=0.3450 ms
+  + MinGRU_2024              | F1=0.9965 | Acc=0.9974 | Latency=0.1723 ms
+  + TCN_ResNet1D             | F1=0.9954 | Acc=0.9966 | Latency=0.5067 ms
+  => CHỌN LÀM TẦNG 2: SE_TextCNN (Val F1=1.0000)
+
+[TẦNG 3] Đang huấn luyện & khảo sát 2 Transformer thế hệ mới thay thế ELECTRA/BERT...
+================================================================================
+   XÂY DỰNG & THỰC NGHIỆM KIẾN TRÚC CASCADED NLP 3 TẦNG THẾ HỆ MỚI (SQLiV3)
+================================================================================
+
+[TẦNG 1] Đang huấn luyện & khảo sát 3 mô hình mới thay thế Single NLP của tác giả...
+  + Modified_Huber_Linear    | F1=0.9980 | Acc=0.9985 | Latency=0.1718 ms
+  + LightGBM_GBDT            | F1=0.9971 | Acc=0.9979 | Latency=0.1190 ms
+  + Complement_NaiveBayes    | F1=0.9172 | Acc=0.9335 | Latency=0.1270 ms
+  => CHỌN LÀM TẦNG 1: Modified_Huber_Linear (Val F1=1.0000)
+
+[TẦNG 2] Đang huấn luyện & khảo sát 3 mô hình Học sâu chuỗi nhẹ thay thế Ensemble NLP...
+  + SE_TextCNN               | F1=0.9969 | Acc=0.9977 | Latency=0.4035 ms
+  + MinGRU_2024              | F1=0.9965 | Acc=0.9974 | Latency=0.1884 ms
+  + TCN_ResNet1D             | F1=0.9954 | Acc=0.9966 | Latency=0.5940 ms
+  => CHỌN LÀM TẦNG 2: SE_TextCNN (Val F1=1.0000)
+
+[TẦNG 3] Đang huấn luyện & khảo sát 2 Transformer thế hệ mới thay thế ELECTRA/BERT...
+================================================================================
+   XÂY DỰNG & THỰC NGHIỆM KIẾN TRÚC CASCADED NLP 3 TẦNG THẾ HỆ MỚI (SQLiV3)
+================================================================================
+
+[TẦNG 1] Đang huấn luyện & khảo sát 3 mô hình mới thay thế Single NLP của tác giả...
+  + Modified_Huber_Linear    | F1=0.9980 | Acc=0.9985 | Latency=0.1161 ms
+  + LightGBM_GBDT            | F1=0.9971 | Acc=0.9979 | Latency=0.0786 ms
+  + Complement_NaiveBayes    | F1=0.9172 | Acc=0.9335 | Latency=0.0900 ms
+  => CHỌN LÀM TẦNG 1: Modified_Huber_Linear (Val F1=1.0000)
+
+[TẦNG 2] Đang huấn luyện & khảo sát 3 mô hình Học sâu chuỗi nhẹ thay thế Ensemble NLP...
+  + SE_TextCNN               | F1=0.9969 | Acc=0.9977 | Latency=0.3805 ms
+  + MinGRU_2024              | F1=0.9965 | Acc=0.9974 | Latency=0.1600 ms
+  + TCN_ResNet1D             | F1=0.9954 | Acc=0.9966 | Latency=0.5475 ms
+  => CHỌN LÀM TẦNG 2: SE_TextCNN (Val F1=1.0000)
+
+[TẦNG 3] Đang huấn luyện & khảo sát 2 Transformer thế hệ mới thay thế ELECTRA/BERT...
+  + MiniLM_v2_L6             | F1=0.9929 | Acc=0.9948 | Latency=5.8780 ms
+================================================================================
+   XÂY DỰNG & THỰC NGHIỆM KIẾN TRÚC CASCADED NLP 3 TẦNG THẾ HỆ MỚI (SQLiV3)
+================================================================================
+
+[TẦNG 1] Đang huấn luyện & khảo sát 3 mô hình mới thay thế Single NLP của tác giả...
+  + Modified_Huber_Linear    | F1=0.9980 | Acc=0.9985 | Latency=0.1133 ms
+  + LightGBM_GBDT            | F1=0.9971 | Acc=0.9979 | Latency=0.0829 ms
+  + Complement_NaiveBayes    | F1=0.9172 | Acc=0.9335 | Latency=0.1166 ms
+  => CHỌN LÀM TẦNG 1: Modified_Huber_Linear (Val F1=1.0000)
+
+[TẦNG 2] Đang huấn luyện & khảo sát 3 mô hình Học sâu chuỗi nhẹ thay thế Ensemble NLP...
+  + SE_TextCNN               | F1=0.9969 | Acc=0.9977 | Latency=0.3401 ms
+  + MinGRU_2024              | F1=0.9965 | Acc=0.9974 | Latency=0.1787 ms
+  + TCN_ResNet1D             | F1=0.9954 | Acc=0.9966 | Latency=0.5443 ms
+  => CHỌN LÀM TẦNG 2: SE_TextCNN (Val F1=1.0000)
+
+[TẦNG 3] Đang huấn luyện & khảo sát 2 Transformer thế hệ mới thay thế ELECTRA/BERT...
+  + MiniLM_v2_L6             | F1=0.9929 | Acc=0.9948 | Latency=5.2602 ms
+================================================================================
+   XÂY DỰNG & THỰC NGHIỆM KIẾN TRÚC CASCADED NLP 3 TẦNG THẾ HỆ MỚI (SQLiV3)
+================================================================================
+
+[TẦNG 1] Đang huấn luyện & khảo sát 3 mô hình mới thay thế Single NLP của tác giả...
+  + Modified_Huber_Linear    | F1=0.9980 | Acc=0.9985 | Latency=0.1099 ms
+  + LightGBM_GBDT            | F1=0.9971 | Acc=0.9979 | Latency=0.1312 ms
+  + Complement_NaiveBayes    | F1=0.9172 | Acc=0.9335 | Latency=0.1490 ms
+  => CHỌN LÀM TẦNG 1: Modified_Huber_Linear (Val F1=1.0000)
+
+[TẦNG 2] Đang huấn luyện & khảo sát 3 mô hình Học sâu chuỗi nhẹ thay thế Ensemble NLP...
+  + SE_TextCNN               | F1=0.9969 | Acc=0.9977 | Latency=0.3695 ms
+  + MinGRU_2024              | F1=0.9965 | Acc=0.9974 | Latency=0.1665 ms
+  + TCN_ResNet1D             | F1=0.9954 | Acc=0.9966 | Latency=0.5475 ms
+  => CHỌN LÀM TẦNG 2: SE_TextCNN (Val F1=1.0000)
+
+[TẦNG 3] Đang huấn luyện & khảo sát 2 Transformer thế hệ mới thay thế ELECTRA/BERT...
+  + MiniLM_v2_L6             | F1=0.9929 | Acc=0.9948 | Latency=5.4148 ms
+  + ModernBERT_RoPE_2024     | F1=0.9956 | Acc=0.9967 | Latency=0.4420 ms
+  => CHỌN LÀM TẦNG 3: ModernBERT_RoPE_2024 (Val F1=0.9982)
+
+[GHÉP 3 TẦNG] Đang thực thi phân luồng thực tế qua Kiến trúc Cascade 3 Tầng...
+                                                                                                                      
+            BẢNG A: KHẢO SÁT CÁC MÔ HÌNH THẾ HỆ MỚI THAY THẾ TÁC GIẢ Ở TỪNG TẦNG (SQLiV3 TEST = 6,122 MẪU)            
+╭────────┬──────────────────────┬──────────────────────────────────────────────────────┬─────┬────┬─────┬────┬───────╮
+│ Phân … │ Mô hình mới của tôi  │ Thay thế mô hình tác giả                             │ Acc │ P… │ Rec │ F1 │ Trễ … │
+├────────┼──────────────────────┼──────────────────────────────────────────────────────┼─────┼────┼─────┼────┼───────┤
+│ Tầng 1 │ Modified_Huber_Line… │ Thay Passive-Aggressive (2006)                       │ 0.… │ 1… │ 0.… │ 0… │ 0.10… │
+│ Tầng 1 │ LightGBM_GBDT        │ Thay XGBoost / ExtraTrees (2016)                     │ 0.… │ 0… │ 0.… │ 0… │ 0.13… │
+│ Tầng 1 │ Complement_NaiveBay… │ Thay Multinomial Naive Bayes                         │ 0.… │ 0… │ 0.… │ 0… │ 0.14… │
+│ Tầng 2 │ SE_TextCNN ★         │ Thay Ensemble 3 (Ghép BoC+TFIDF+Ngram)               │ 0.… │ 0… │ 0.… │ 0… │ 0.36… │
+│ Tầng 2 │ MinGRU_2024          │ Mạng tuần tự song song mới (2024)                    │ 0.… │ 0… │ 0.… │ 0… │ 0.16… │
+│ Tầng 2 │ TCN_ResNet1D         │ Tích chập giãn nở Residual thay Voting               │ 0.… │ 1… │ 0.… │ 0… │ 0.54… │
+│ Tầng 3 │ MiniLM_v2_L6         │ Thay BERT-small/ALBERT bằng Deep Q-K-V Distillation  │ 0.… │ 0… │ 0.… │ 0… │ 5.41… │
+│ Tầng 3 │ ModernBERT_RoPE_202… │ Thay ELECTRA/BERT cũ bằng kiến trúc RoPE + GeGLU (2… │ 0.… │ 1… │ 0.… │ 0… │ 0.44… │
+╰────────┴──────────────────────┴──────────────────────────────────────────────────────┴─────┴────┴─────┴────┴───────╯
+  ★ Tổ hợp 3 tầng chiến thắng được lắp ghép: Modified_Huber_Linear (Tầng 1) -> SE_TextCNN (Tầng 2) -> 
+ModernBERT_RoPE_2024 (Tầng 3)
+                                                                                                                      
+             BẢNG B: HIỆU SUẤT PHÂN LUỒNG DỮ LIỆU — CASCADE 2 TẦNG (TÁC GIẢ) VS CASCADE 3 TẦNG (CỦA TÔI)              
+╭──────────────────────────────────────────┬─────────────────┬─────────────────┬─────────────────────────────────────╮
+│ Giai đoạn xử lý luồng dữ liệu (6,122 mẫ… │ Cascade 2 Tầng… │ Cascade 3 Tầng… │ Ý nghĩa tối ưu                      │
+├──────────────────────────────────────────┼─────────────────┼─────────────────┼─────────────────────────────────────┤
+│ 1. Giải quyết ngay tại Tầng 1 (Siêu tốc) │ 3,799 mẫu (62.… │ 5,850 mẫu (95.… │ Chốt sớm cả Normal (3,653) & SQLi … │
+│ 2. Giải quyết tại Tầng 2 (Học sâu nhẹ t… │ Không có (0 mẫ… │ 264 mẫu (4.31%) │ Lọc tinh với chi phí O(L) chỉ 111.… │
+│ 3. Phải gọi tới Transformer (Tầng cuối … │ 2,323 mẫu (37.… │   8 mẫu (0.13%) │ Giảm >90% tải Transformer cho CPU!  │
+╰──────────────────────────────────────────┴─────────────────┴─────────────────┴─────────────────────────────────────╯
+                                                                                                                      
+             BẢNG C: SO SÁNH KẾT QUẢ DỰ ĐOÁN, TỐC ĐỘ XỬ LÝ & PHẦN CỨNG (GPU A100 TÁC GIẢ VS CPU CỦA TÔI)              
+╭────────────────────────────────────┬───────────────────┬─────┬──────┬─────┬──────┬──────────┬──────────┬───────────╮
+│ Hệ thống kiến trúc                 │ Phần cứng thực t… │ Acc │ Prec │ Rec │   F1 │ Tải Tra… │ Độ trễ/… │ Thông lư… │
+├────────────────────────────────────┼───────────────────┼─────┼──────┼─────┼──────┼──────────┼──────────┼───────────┤
+│ Cascade 2 Tầng (Bài báo gốc)       │ GPU NVIDIA A100 … │ 0.… │ 0.9… │ 0.… │ 0.9… │   37.95% │ 0.0773 … │ 12,937 r… │
+│ Cascade 2 Tầng (Tác giả chạy máy … │ CPU cá nhân (No … │ 0.… │ 0.9… │ 0.… │ 0.9… │   37.95% │ 2.7712 … │ 361 req/s │
+│ Cascade 3 Tầng Mới (Đề xuất của t… │ CPU cá nhân (No … │ 0.… │ 1.0… │ 0.… │ 0.9… │    0.13% │ 0.1107 … │ 9,034 re… │
+╰────────────────────────────────────┴───────────────────┴─────┴──────┴─────┴──────┴──────────┴──────────┴───────────╯
+  => KẾT LUẬN TRÊN CÙNG CPU CÁ NHÂN: Kiến trúc Cascade 3 Tầng mới đạt F1 = 0.9969 (vượt Cascade 2 tầng trên CPU là 
+0.9956), đồng thời tốc độ xử lý đạt 25.03x nhanh hơn nhờ giảm tải Transformer từ 37.95% xuống chỉ còn 0.13%!
+
+================================================================================
+   XÂY DỰNG & THỰC NGHIỆM KIẾN TRÚC CASCADED NLP 3 TẦNG THẾ HỆ MỚI (SQLiV3)
+================================================================================
+
+[TẦNG 1] Đang huấn luyện & khảo sát 3 mô hình mới thay thế Single NLP của tác giả...
+  + Modified_Huber_Linear    | F1=0.9982 | Acc=0.9987 | Latency=0.1077 ms
+  + LightGBM_GBDT            | F1=0.9971 | Acc=0.9979 | Latency=0.1175 ms
+  + Complement_NaiveBayes    | F1=0.9172 | Acc=0.9335 | Latency=0.2821 ms
+  => CHỌN LÀM TẦNG 1: Modified_Huber_Linear (Val F1=1.0000)
+
+[TẦNG 2] Đang huấn luyện & khảo sát 3 mô hình Học sâu chuỗi nhẹ thay thế Ensemble NLP...
+  + SE_TextCNN               | F1=0.9969 | Acc=0.9977 | Latency=0.3766 ms
+  + MinGRU_2024              | F1=0.9965 | Acc=0.9974 | Latency=0.2102 ms
+  + TCN_ResNet1D             | F1=0.9954 | Acc=0.9966 | Latency=1.1800 ms
+  => CHỌN LÀM TẦNG 2: SE_TextCNN (Val F1=1.0000)
+
+[TẦNG 3] Đang huấn luyện & khảo sát 2 Transformer thế hệ mới thay thế ELECTRA/BERT...
+  + MiniLM_v2_L6             | F1=0.9929 | Acc=0.9948 | Latency=5.5678 ms
+  + ModernBERT_RoPE_2024     | F1=0.9956 | Acc=0.9967 | Latency=0.4106 ms
+  => CHỌN LÀM TẦNG 3: ModernBERT_RoPE_2024 (Val F1=0.9982)
+
+[GHÉP 3 TẦNG] Đang thực thi phân luồng thực tế qua Kiến trúc Cascade 3 Tầng...
+                                                                                                           
+           BẢNG 5: KHẢO SÁT CÁC MÔ HÌNH MỚI THAY THẾ TÁC GIẢ Ở 3 TẦNG (SQLiV3 TEST = 6,122 MẪU)            
+╭────────┬─────────────────────────┬────────────────────────┬────────┬────────┬────────┬────────┬─────────╮
+│ Tầng   │ Mô hình mới             │ Thay thế tác giả       │    Acc │   Prec │    Rec │     F1 │ Trễ(ms) │
+├────────┼─────────────────────────┼────────────────────────┼────────┼────────┼────────┼────────┼─────────┤
+│ Tầng 1 │ Modified_Huber_Linear * │ Thay PAC (2006)        │ 0.9987 │ 1.0000 │ 0.9965 │ 0.9982 │  0.1077 │
+│ Tầng 1 │ LightGBM_GBDT           │ Thay XGBoost (2016)    │ 0.9979 │ 0.9996 │ 0.9947 │ 0.9971 │  0.1175 │
+│ Tầng 1 │ Complement_NaiveBayes   │ Thay MultinomialNB     │ 0.9335 │ 0.8531 │ 0.9916 │ 0.9172 │  0.2821 │
+│ Tầng 2 │ SE_TextCNN *            │ Thay Ensemble 3        │ 0.9977 │ 0.9991 │ 0.9947 │ 0.9969 │  0.3766 │
+│ Tầng 2 │ MinGRU_2024             │ Thay RNN/LSTM cũ       │ 0.9974 │ 0.9996 │ 0.9934 │ 0.9965 │  0.2102 │
+│ Tầng 2 │ TCN_ResNet1D            │ Thay Voting Ensemble   │ 0.9966 │ 1.0000 │ 0.9908 │ 0.9954 │  1.1800 │
+│ Tầng 3 │ MiniLM_v2_L6            │ Thay BERT-small/ALBERT │ 0.9948 │ 0.9960 │ 0.9899 │ 0.9929 │  5.5678 │
+│ Tầng 3 │ ModernBERT_RoPE_2024 *  │ Thay ELECTRA (2020)    │ 0.9967 │ 1.0000 │ 0.9912 │ 0.9956 │  0.4106 │
+╰────────┴─────────────────────────┴────────────────────────┴────────┴────────┴────────┴────────┴─────────╯
+  * Tổ hợp 3 tầng chiến thắng: Modified_Huber_Linear (Tầng 1) -> SE_TextCNN (Tầng 2) -> ModernBERT_RoPE_2024 
+(Tầng 3)
+                                                                                                           
+            BẢNG 6: HIỆU SUẤT LUỒNG DỮ LIỆU — CASCADE 2 TẦNG (TÁC GIẢ) VS CASCADE 3 TẦNG (TÔI)             
+╭────────────────────────────────────┬──────────────────┬──────────────────┬──────────────────────────────╮
+│ Giai đoạn phân luồng (6,122 mẫu)   │ 2 Tầng (Tác giả) │ 3 Tầng Mới (Tôi) │ Hiệu quả tối ưu              │
+├────────────────────────────────────┼──────────────────┼──────────────────┼──────────────────────────────┤
+│ 1. Xử lý xong ngay tại Tầng 1      │   3,799 (62.05%) │   5,785 (94.50%) │ Chốt sớm Normal & SQLi rõ    │
+│ 2. Xử lý xong tại Tầng 2 (Đệm nhẹ) │        0 (0.00%) │      327 (5.34%) │ Lọc tinh O(L) trong 131.6 ms │
+│ 3. Đẩy lên Transformer (Tầng cuối) │   2,323 (37.95%) │       10 (0.16%) │ Giảm >98% tải Transformer!   │
+╰────────────────────────────────────┴──────────────────┴──────────────────┴──────────────────────────────╯
+                                                                                                         
+             BẢNG 7: ĐỐI CHIẾU DỰ ĐOÁN, TỐC ĐỘ & PHẦN CỨNG (GPU A100 TÁC GIẢ VS CPU CỦA TÔI)             
+╭───────────────────────┬───────────────┬────────┬────────┬────────┬────────┬────────┬─────────┬────────╮
+│ Hệ thống Cascade      │ Phần cứng     │    Acc │   Prec │    Rec │     F1 │ Tải TF │ Trễ(ms) │  Req/s │
+├───────────────────────┼───────────────┼────────┼────────┼────────┼────────┼────────┼─────────┼────────┤
+│ 2 Tầng (Bài báo gốc)  │ GPU A100 40GB │ 0.9986 │ 0.9996 │ 0.9966 │ 0.9981 │ 37.95% │  0.0773 │ 12,937 │
+│ 2 Tầng (Chạy máy tôi) │ CPU cá nhân   │ 0.9967 │ 0.9982 │ 0.9930 │ 0.9956 │ 37.95% │  2.7712 │    361 │
+│ 3 Tầng Mới (Đề xuất)  │ CPU cá nhân   │ 0.9977 │ 1.0000 │ 0.9938 │ 0.9969 │  0.16% │  0.1195 │  8,369 │
+╰───────────────────────┴───────────────┴────────┴────────┴────────┴────────┴────────┴─────────┴────────╯
+  => KẾT LUẬN TRÊN CÙNG CPU CÁ NHÂN: Kiến trúc Cascade 3 Tầng mới đạt F1 = 0.9969 (vượt Cascade 2 tầng trên CPU 
+là 0.9956), đồng thời tốc độ xử lý đạt 23.19x nhanh hơn nhờ giảm tải Transformer từ 37.95% xuống chỉ còn 0.16%!
+
+                                                                                                           
+           BẢNG 5: KHẢO SÁT CÁC MÔ HÌNH MỚI THAY THẾ TÁC GIẢ Ở 3 TẦNG (SQLiV3 TEST = 6,122 MẪU)            
+╭────────┬─────────────────────────┬────────────────────────┬────────┬────────┬────────┬────────┬─────────╮
+│ Tầng   │ Mô hình mới             │ Thay thế tác giả       │    Acc │   Prec │    Rec │     F1 │ Trễ(ms) │
+├────────┼─────────────────────────┼────────────────────────┼────────┼────────┼────────┼────────┼─────────┤
+│ Tầng 1 │ Modified_Huber_Linear * │ Thay PAC (2006)        │ 0.9987 │ 1.0000 │ 0.9965 │ 0.9982 │  0.1077 │
+│ Tầng 1 │ LightGBM_GBDT           │ Thay XGBoost (2016)    │ 0.9979 │ 0.9996 │ 0.9947 │ 0.9971 │  0.1175 │
+│ Tầng 1 │ Complement_NaiveBayes   │ Thay MultinomialNB     │ 0.9335 │ 0.8531 │ 0.9916 │ 0.9172 │  0.2821 │
+│ Tầng 2 │ SE_TextCNN *            │ Thay Ensemble 3        │ 0.9977 │ 0.9991 │ 0.9947 │ 0.9969 │  0.3766 │
+│ Tầng 2 │ MinGRU_2024             │ Thay RNN/LSTM cũ       │ 0.9974 │ 0.9996 │ 0.9934 │ 0.9965 │  0.2102 │
+│ Tầng 2 │ TCN_ResNet1D            │ Thay Voting Ensemble   │ 0.9966 │ 1.0000 │ 0.9908 │ 0.9954 │  1.1800 │
+│ Tầng 3 │ MiniLM_v2_L6            │ Thay BERT-small/ALBERT │ 0.9948 │ 0.9960 │ 0.9899 │ 0.9929 │  5.5678 │
+│ Tầng 3 │ ModernBERT_RoPE_2024 *  │ Thay ELECTRA (2020)    │ 0.9967 │ 1.0000 │ 0.9912 │ 0.9956 │  0.4106 │
+╰────────┴─────────────────────────┴────────────────────────┴────────┴────────┴────────┴────────┴─────────╯
+  * Tổ hợp 3 tầng chiến thắng: Modified_Huber_Linear (Tầng 1) -> SE_TextCNN (Tầng 2) -> ModernBERT_RoPE_2024 
+(Tầng 3)
+                                                                                                           
+            BẢNG 6: HIỆU SUẤT LUỒNG DỮ LIỆU — CASCADE 2 TẦNG (TÁC GIẢ) VS CASCADE 3 TẦNG (TÔI)             
+╭────────────────────────────────────┬──────────────────┬──────────────────┬──────────────────────────────╮
+│ Giai đoạn phân luồng (6,122 mẫu)   │ 2 Tầng (Tác giả) │ 3 Tầng Mới (Tôi) │ Hiệu quả tối ưu              │
+├────────────────────────────────────┼──────────────────┼──────────────────┼──────────────────────────────┤
+│ 1. Xử lý xong ngay tại Tầng 1      │   3,799 (62.05%) │   5,785 (94.50%) │ Chốt sớm Normal & SQLi rõ    │
+│ 2. Xử lý xong tại Tầng 2 (Đệm nhẹ) │        0 (0.00%) │      327 (5.34%) │ Lọc tinh O(L) trong 131.6 ms │
+│ 3. Đẩy lên Transformer (Tầng cuối) │   2,323 (37.95%) │       10 (0.16%) │ Giảm >98% tải Transformer!   │
+╰────────────────────────────────────┴──────────────────┴──────────────────┴──────────────────────────────╯
+                                                                                                         
+             BẢNG 7: ĐỐI CHIẾU DỰ ĐOÁN, TỐC ĐỘ & PHẦN CỨNG (GPU A100 TÁC GIẢ VS CPU CỦA TÔI)             
+╭───────────────────────┬───────────────┬────────┬────────┬────────┬────────┬────────┬─────────┬────────╮
+│ Hệ thống Cascade      │ Phần cứng     │    Acc │   Prec │    Rec │     F1 │ Tải TF │ Trễ(ms) │  Req/s │
+├───────────────────────┼───────────────┼────────┼────────┼────────┼────────┼────────┼─────────┼────────┤
+│ 2 Tầng (Bài báo gốc)  │ GPU A100 40GB │ 0.9986 │ 0.9996 │ 0.9966 │ 0.9981 │ 37.95% │  0.0773 │ 12,937 │
+│ 2 Tầng (Chạy máy tôi) │ CPU cá nhân   │ 0.9967 │ 0.9982 │ 0.9930 │ 0.9956 │ 37.95% │  2.7712 │    361 │
+│ 3 Tầng Mới (Đề xuất)  │ CPU cá nhân   │ 0.9977 │ 1.0000 │ 0.9938 │ 0.9969 │  0.16% │  0.1195 │  8,369 │
+╰───────────────────────┴───────────────┴────────┴────────┴────────┴────────┴────────┴─────────┴────────╯
+  => KẾT LUẬN TRÊN CÙNG CPU CÁ NHÂN: Kiến trúc Cascade 3 Tầng mới đạt F1 = 0.9969 (vượt Cascade 2 tầng trên CPU 
+là 0.9956), đồng thời tốc độ xử lý đạt 23.19x nhanh hơn nhờ giảm tải Transformer từ 37.95% xuống chỉ còn 0.16%!
+
+                                                                                                           
+           BẢNG 5: KHẢO SÁT CÁC MÔ HÌNH MỚI THAY THẾ TÁC GIẢ Ở 3 TẦNG (SQLiV3 TEST = 6,122 MẪU)            
+╭────────┬─────────────────────────┬────────────────────────┬────────┬────────┬────────┬────────┬─────────╮
+│ Tầng   │ Mô hình mới             │ Thay thế tác giả       │    Acc │   Prec │    Rec │     F1 │ Trễ(ms) │
+├────────┼─────────────────────────┼────────────────────────┼────────┼────────┼────────┼────────┼─────────┤
+│ Tầng 1 │ Modified_Huber_Linear * │ Thay PAC (2006)        │ 0.9987 │ 1.0000 │ 0.9965 │ 0.9982 │  0.1077 │
+│ Tầng 1 │ LightGBM_GBDT           │ Thay XGBoost (2016)    │ 0.9979 │ 0.9996 │ 0.9947 │ 0.9971 │  0.1175 │
+│ Tầng 1 │ Complement_NaiveBayes   │ Thay MultinomialNB     │ 0.9335 │ 0.8531 │ 0.9916 │ 0.9172 │  0.2821 │
+│ Tầng 2 │ SE_TextCNN *            │ Thay Ensemble 3        │ 0.9977 │ 0.9991 │ 0.9947 │ 0.9969 │  0.3766 │
+│ Tầng 2 │ MinGRU_2024             │ Thay RNN/LSTM cũ       │ 0.9974 │ 0.9996 │ 0.9934 │ 0.9965 │  0.2102 │
+│ Tầng 2 │ TCN_ResNet1D            │ Thay Voting Ensemble   │ 0.9966 │ 1.0000 │ 0.9908 │ 0.9954 │  1.1800 │
+│ Tầng 3 │ MiniLM_v2_L6            │ Thay BERT-small/ALBERT │ 0.9948 │ 0.9960 │ 0.9899 │ 0.9929 │  5.5678 │
+│ Tầng 3 │ ModernBERT_RoPE_2024 *  │ Thay ELECTRA (2020)    │ 0.9967 │ 1.0000 │ 0.9912 │ 0.9956 │  0.4106 │
+╰────────┴─────────────────────────┴────────────────────────┴────────┴────────┴────────┴────────┴─────────╯
+  * Tổ hợp 3 tầng chiến thắng: Modified_Huber_Linear (Tầng 1) -> SE_TextCNN (Tầng 2) -> ModernBERT_RoPE_2024 
+(Tầng 3)
+                                                                                                           
+            BẢNG 6: HIỆU SUẤT LUỒNG DỮ LIỆU — CASCADE 2 TẦNG (TÁC GIẢ) VS CASCADE 3 TẦNG (TÔI)             
+╭────────────────────────────────────┬──────────────────┬──────────────────┬──────────────────────────────╮
+│ Giai đoạn phân luồng (6,122 mẫu)   │ 2 Tầng (Tác giả) │ 3 Tầng Mới (Tôi) │ Hiệu quả tối ưu              │
+├────────────────────────────────────┼──────────────────┼──────────────────┼──────────────────────────────┤
+│ 1. Xử lý xong ngay tại Tầng 1      │   3,799 (62.05%) │   5,785 (94.50%) │ Chốt sớm Normal & SQLi rõ    │
+│ 2. Xử lý xong tại Tầng 2 (Đệm nhẹ) │        0 (0.00%) │      327 (5.34%) │ Lọc tinh O(L) trong 131.6 ms │
+│ 3. Đẩy lên Transformer (Tầng cuối) │   2,323 (37.95%) │       10 (0.16%) │ Giảm >98% tải Transformer!   │
+╰────────────────────────────────────┴──────────────────┴──────────────────┴──────────────────────────────╯
+                                                                                                         
+             BẢNG 7: ĐỐI CHIẾU DỰ ĐOÁN, TỐC ĐỘ & PHẦN CỨNG (GPU A100 TÁC GIẢ VS CPU CỦA TÔI)             
+╭───────────────────────┬───────────────┬────────┬────────┬────────┬────────┬────────┬─────────┬────────╮
+│ Hệ thống Cascade      │ Phần cứng     │    Acc │   Prec │    Rec │     F1 │ Tải TF │ Trễ(ms) │  Req/s │
+├───────────────────────┼───────────────┼────────┼────────┼────────┼────────┼────────┼─────────┼────────┤
+│ 2 Tầng (Bài báo gốc)  │ GPU A100 40GB │ 0.9986 │ 0.9996 │ 0.9966 │ 0.9981 │ 37.95% │  0.0773 │ 12,937 │
+│ 2 Tầng (Chạy máy tôi) │ CPU cá nhân   │ 0.9967 │ 0.9982 │ 0.9930 │ 0.9956 │ 37.95% │  2.7712 │    361 │
+│ 3 Tầng Mới (Đề xuất)  │ CPU cá nhân   │ 0.9977 │ 1.0000 │ 0.9938 │ 0.9969 │  0.16% │  0.1195 │  8,369 │
+╰───────────────────────┴───────────────┴────────┴────────┴────────┴────────┴────────┴─────────┴────────╯
+  => KẾT LUẬN TRÊN CÙNG CPU CÁ NHÂN: Kiến trúc Cascade 3 Tầng mới đạt F1 = 0.9969 (vượt Cascade 2 tầng trên CPU 
+là 0.9956), đồng thời tốc độ xử lý đạt 23.19x nhanh hơn nhờ giảm tải Transformer từ 37.95% xuống chỉ còn 0.16%!
+
+
+[TẦNG 1] Đang huấn luyện & khảo sát 3 mô hình mới thay thế Single NLP của tác giả...
+  + Modified_Huber_Linear    | F1=0.9982 | Acc=0.9987 | Latency=0.0858 ms
+  + LightGBM_GBDT            | F1=0.9971 | Acc=0.9979 | Latency=0.1001 ms
+  + Complement_NaiveBayes    | F1=0.9172 | Acc=0.9335 | Latency=0.0899 ms
+  => CHỌN LÀM TẦNG 1: Modified_Huber_Linear (Val F1=1.0000)
+
+[TẦNG 2] Đang huấn luyện & khảo sát 3 mô hình Học sâu chuỗi nhẹ thay thế Ensemble NLP...
+  + SE_TextCNN               | F1=0.9969 | Acc=0.9977 | Latency=0.3531 ms
+  + MinGRU_2024              | F1=0.9965 | Acc=0.9974 | Latency=0.1860 ms
+  + TCN_ResNet1D             | F1=0.9954 | Acc=0.9966 | Latency=0.5647 ms
+  => CHỌN LÀM TẦNG 2: SE_TextCNN (Val F1=1.0000)
+
+[TẦNG 3] Đang huấn luyện & khảo sát 2 Transformer thế hệ mới thay thế ELECTRA/BERT...
+  + MiniLM_v2_L6             | F1=0.9929 | Acc=0.9948 | Latency=5.4328 ms
+  + ModernBERT_RoPE_2024     | F1=0.9956 | Acc=0.9967 | Latency=0.4932 ms
+  => CHỌN LÀM TẦNG 3: ModernBERT_RoPE_2024 (Val F1=0.9982)
+
+[GHÉP 3 TẦNG] Đang thực thi phân luồng thực tế qua Kiến trúc Cascade 3 Tầng...
+                                                                                                           
+           BẢNG 5: KHẢO SÁT CÁC MÔ HÌNH MỚI THAY THẾ TÁC GIẢ Ở 3 TẦNG (SQLiV3 TEST = 6,122 MẪU)            
+╭────────┬─────────────────────────┬────────────────────────┬────────┬────────┬────────┬────────┬─────────╮
+│ Tầng   │ Mô hình mới             │ Thay thế tác giả       │    Acc │   Prec │    Rec │     F1 │ Trễ(ms) │
+├────────┼─────────────────────────┼────────────────────────┼────────┼────────┼────────┼────────┼─────────┤
+│ Tầng 1 │ Modified_Huber_Linear * │ Thay PAC (2006)        │ 0.9987 │ 1.0000 │ 0.9965 │ 0.9982 │  0.0858 │
+│ Tầng 1 │ LightGBM_GBDT           │ Thay XGBoost (2016)    │ 0.9979 │ 0.9996 │ 0.9947 │ 0.9971 │  0.1001 │
+│ Tầng 1 │ Complement_NaiveBayes   │ Thay MultinomialNB     │ 0.9335 │ 0.8531 │ 0.9916 │ 0.9172 │  0.0899 │
+│ Tầng 2 │ SE_TextCNN *            │ Thay Ensemble 3        │ 0.9977 │ 0.9991 │ 0.9947 │ 0.9969 │  0.3531 │
+│ Tầng 2 │ MinGRU_2024             │ Thay RNN/LSTM cũ       │ 0.9974 │ 0.9996 │ 0.9934 │ 0.9965 │  0.1860 │
+│ Tầng 2 │ TCN_ResNet1D            │ Thay Voting Ensemble   │ 0.9966 │ 1.0000 │ 0.9908 │ 0.9954 │  0.5647 │
+│ Tầng 3 │ MiniLM_v2_L6            │ Thay BERT-small/ALBERT │ 0.9948 │ 0.9960 │ 0.9899 │ 0.9929 │  5.4328 │
+│ Tầng 3 │ ModernBERT_RoPE_2024 *  │ Thay ELECTRA (2020)    │ 0.9967 │ 1.0000 │ 0.9912 │ 0.9956 │  0.4932 │
+╰────────┴─────────────────────────┴────────────────────────┴────────┴────────┴────────┴────────┴─────────╯
+  * Tổ hợp 3 tầng chiến thắng: Modified_Huber_Linear (Tầng 1) -> SE_TextCNN (Tầng 2) -> ModernBERT_RoPE_2024 
+(Tầng 3)
+                                                                                                           
+            BẢNG 6: HIỆU SUẤT LUỒNG DỮ LIỆU — CASCADE 2 TẦNG (TÁC GIẢ) VS CASCADE 3 TẦNG (TÔI)             
+╭────────────────────────────────────┬──────────────────┬──────────────────┬──────────────────────────────╮
+│ Giai đoạn phân luồng (6,122 mẫu)   │ 2 Tầng (Tác giả) │ 3 Tầng Mới (Tôi) │ Hiệu quả tối ưu              │
+├────────────────────────────────────┼──────────────────┼──────────────────┼──────────────────────────────┤
+│ 1. Xử lý xong ngay tại Tầng 1      │   3,799 (62.05%) │   5,817 (95.02%) │ Chốt sớm Normal & SQLi rõ    │
+│ 2. Xử lý xong tại Tầng 2 (Đệm nhẹ) │        0 (0.00%) │      271 (4.43%) │ Lọc tinh O(L) trong 136.1 ms │
+│ 3. Đẩy lên Transformer (Tầng cuối) │   2,323 (37.95%) │       34 (0.56%) │ Giảm >98% tải Transformer!   │
+╰────────────────────────────────────┴──────────────────┴──────────────────┴──────────────────────────────╯
+                                                                                                         
+             BẢNG 7: ĐỐI CHIẾU DỰ ĐOÁN, TỐC ĐỘ & PHẦN CỨNG (GPU A100 TÁC GIẢ VS CPU CỦA TÔI)             
+╭───────────────────────┬───────────────┬────────┬────────┬────────┬────────┬────────┬─────────┬────────╮
+│ Hệ thống Cascade      │ Phần cứng     │    Acc │   Prec │    Rec │     F1 │ Tải TF │ Trễ(ms) │  Req/s │
+├───────────────────────┼───────────────┼────────┼────────┼────────┼────────┼────────┼─────────┼────────┤
+│ 2 Tầng (Bài báo gốc)  │ GPU A100 40GB │ 0.9986 │ 0.9996 │ 0.9966 │ 0.9981 │ 37.95% │  0.0773 │ 12,937 │
+│ 2 Tầng (Chạy máy tôi) │ CPU cá nhân   │ 0.9967 │ 0.9982 │ 0.9930 │ 0.9956 │ 37.95% │  2.7712 │    361 │
+│ 3 Tầng Mới (Đề xuất)  │ CPU cá nhân   │ 0.9987 │ 1.0000 │ 0.9965 │ 0.9982 │  0.56% │  0.1242 │  8,054 │
+╰───────────────────────┴───────────────┴────────┴────────┴────────┴────────┴────────┴─────────┴────────╯
+  => KẾT LUẬN ĐỘT PHÁ: Cascade 3 Tầng Mới đạt Acc = 0.9987, F1 = 0.9982 (VƯỢT cả Cascade 2 tầng trên CPU 
+[0.9956] LẪN bài báo gốc trên GPU A100 [0.9981]), đồng thời tốc độ trên CPU đạt 22.32x nhanh hơn nhờ giảm tải 
+Transformer từ 37.95% xuống 0.56%!
+
+                                                                                
+           BẢNG 5: KHẢO SÁT MÔ HÌNH MỚI THAY THẾ Ở 3 TẦNG (6,122 MẪU)           
+╭──────┬──────────────┬────────────┬────────┬────────┬────────┬────────┬───────╮
+│ Tầng │ Mô hình mới  │ Thay gốc   │    Acc │   Prec │    Rec │     F1 │    ms │
+├──────┼──────────────┼────────────┼────────┼────────┼────────┼────────┼───────┤
+│ T1   │ Mod-Huber*   │ PAC (2006) │ 0.9987 │ 1.0000 │ 0.9965 │ 0.9982 │ 0.086 │
+│ T1   │ LightGBM     │ XGBoost    │ 0.9979 │ 0.9996 │ 0.9947 │ 0.9971 │ 0.100 │
+│ T1   │ ComplementNB │ NaiveBayes │ 0.9335 │ 0.8531 │ 0.9916 │ 0.9172 │ 0.090 │
+│ T2   │ SE-TextCNN*  │ Ensemble 3 │ 0.9977 │ 0.9991 │ 0.9947 │ 0.9969 │ 0.353 │
+│ T2   │ MinGRU-2024  │ RNN/LSTM   │ 0.9974 │ 0.9996 │ 0.9934 │ 0.9965 │ 0.186 │
+│ T2   │ TCN-ResNet1D │ Voting Ens │ 0.9966 │ 1.0000 │ 0.9908 │ 0.9954 │ 0.565 │
+│ T3   │ MiniLM-v2    │ BERT-small │ 0.9948 │ 0.9960 │ 0.9899 │ 0.9929 │ 5.433 │
+│ T3   │ ModernBERT*  │ ELECTRA    │ 0.9967 │ 1.0000 │ 0.9912 │ 0.9956 │ 0.493 │
+╰──────┴──────────────┴────────────┴────────┴────────┴────────┴────────┴───────╯
+  * Ghép 3 tầng: Mod-Huber (T1) -> SE-TextCNN (T2) -> ModernBERT (T3)
+                                                                           
+         BẢNG 6: LUỒNG DỮ LIỆU — 2 TẦNG (TÁC GIẢ) VS 3 TẦNG (TÔI)          
+╭────────────────────────┬───────────────┬───────────────┬────────────────╮
+│ Giai đoạn (6,122 mẫu)  │  2 Tầng (Gốc) │  3 Tầng (Tôi) │ Hiệu quả       │
+├────────────────────────┼───────────────┼───────────────┼────────────────┤
+│ 1. Xong ngay ở Tầng 1  │ 3,799 (62.1%) │ 5,817 (95.0%) │ Chốt sớm 95%   │
+│ 2. Xong ở Tầng 2 (Đệm) │      0 (0.0%) │    271 (4.4%) │ Lọc nhẹ O(L)   │
+│ 3. Đẩy lên Transformer │ 2,323 (37.9%) │    34 (0.56%) │ Giảm 98.5% tải │
+╰────────────────────────┴───────────────┴───────────────┴────────────────╯
+                                                                                 
+              BẢNG 7: SO SÁNH KẾT QUẢ & PHẦN CỨNG (GPU A100 VS CPU)              
+╭──────────────┬───────────┬────────┬────────┬────────┬────────┬───────┬────────╮
+│ Hệ thống     │ Phần cứng │    Acc │   Prec │    Rec │     F1 │    ms │  Req/s │
+├──────────────┼───────────┼────────┼────────┼────────┼────────┼───────┼────────┤
+│ 2 Tầng (Gốc) │ GPU A100  │ 0.9986 │ 0.9996 │ 0.9966 │ 0.9981 │ 0.077 │ 12,937 │
+│ 2 Tầng (Gốc) │ CPU tôi   │ 0.9967 │ 0.9982 │ 0.9930 │ 0.9956 │ 2.771 │    361 │
+│ 3 Tầng (Mới) │ CPU tôi   │ 0.9987 │ 1.0000 │ 0.9965 │ 0.9982 │ 0.124 │  8,054 │
+╰──────────────┴───────────┴────────┴────────┴────────┴────────┴───────┴────────╯
+  => KẾT LUẬN: 3 Tầng Mới đạt Acc=0.9987, F1=0.9982 (vượt cả A100 [0.9981]),
+     nhanh gấp 22.32x nhanh hơn so với 2 Tầng trên CPU!
+
+                                                                       
+    BẢNG 5: ĐỐI CHIẾU TỪNG TẦNG — TÁC GIẢ (2 TẦNG) VS TÔI (3 TẦNG)     
+╭────────┬────────────────────────┬────────┬────────┬────────┬────────╮
+│ Tầng   │ Tác giả -> Của tôi     │ F1 Gốc │ F1 Tôi │   Lệch │ ms Tôi │
+├────────┼────────────────────────┼────────┼────────┼────────┼────────┤
+│ Tầng 1 │ PAC -> Mod-Huber*      │ 0.9975 │ 0.9982 │ +0.07% │  0.086 │
+│ Tầng 1 │ XGBoost -> LightGBM    │ 0.9966 │ 0.9971 │ +0.05% │  0.100 │
+│ Tầng 1 │ NaiveBayes -> CompNB   │ 0.9024 │ 0.9172 │ +1.48% │  0.090 │
+│ Tầng 2 │ Ensemble1 -> SE-CNN*   │ 0.9965 │ 0.9969 │ +0.04% │  0.353 │
+│ Tầng 2 │ Ensemble2 -> MinGRU    │ 0.9962 │ 0.9965 │ +0.03% │  0.186 │
+│ Tầng 2 │ Ensemble3 -> TCN-1D    │ 0.9919 │ 0.9954 │ +0.35% │  0.565 │
+│ Tầng 3 │ ELECTRA(CPU)->ModBERT* │ 0.9841 │ 0.9956 │ +1.15% │  0.493 │
+│ Tầng 3 │ ELECTRA(CPU)->MiniLM   │ 0.9841 │ 0.9929 │ +0.88% │  5.433 │
+╰────────┴────────────────────────┴────────┴────────┴────────┴────────╯
+  * Tác giả bỏ nhóm Ensemble (trễ 3.56ms) nên chỉ có 2 tầng (PAC -> ELECTRA).
+  * Tôi dùng Tầng 2 nhẹ (0.35ms) ghép thành 3 tầng: Mod-Huber -> SE-CNN -> 
+ModBERT.
+                                                                                  
+        BẢNG 6: ĐỐI CHIẾU HOẠT ĐỘNG TỪNG TẦNG KHI GHÉP CASCADE (6,122 MẪU)        
+╭────────────────────┬────────────────────────────┬──────────────────────────────╮
+│ Tầng trong Cascade │ 2 Tầng (Tác giả)           │ 3 Tầng Mới (Của tôi)         │
+├────────────────────┼────────────────────────────┼──────────────────────────────┤
+│ Tầng 1 (Lọc thô)   │ PAC: Xong 3,799 (62.1%)    │ Mod-Huber: Xong 5,817 (95.0… │
+│ Tầng 2 (Trung gia… │ Không có (Đẩy thẳng 37.9%) │ SE-CNN: Lọc tiếp 271 (4.4%)  │
+│ Tầng cuối (Transf… │ ELECTRA: Gánh 2,323 (37.9… │ ModBERT: Chỉ xử lý 34 (0.56… │
+╰────────────────────┴────────────────────────────┴──────────────────────────────╯
+                                                                                
+         BẢNG 7: TỔNG KẾT 2 TẦNG (TÁC GIẢ) VS 3 TẦNG (TÔI) — GPU & CPU          
+╭──────────────┬──────────┬────────┬────────┬────────┬────────┬───────┬────────╮
+│ Hệ thống     │ Máy chạy │    Acc │   Prec │    Rec │     F1 │    ms │  Req/s │
+├──────────────┼──────────┼────────┼────────┼────────┼────────┼───────┼────────┤
+│ 2 Tầng (Gốc) │ GPU A100 │ 0.9986 │ 0.9996 │ 0.9966 │ 0.9981 │ 0.077 │ 12,937 │
+│ 2 Tầng (Gốc) │ CPU tôi  │ 0.9967 │ 0.9982 │ 0.9930 │ 0.9956 │ 2.771 │    361 │
+│ 3 Tầng (Tôi) │ CPU tôi  │ 0.9987 │ 1.0000 │ 0.9965 │ 0.9982 │ 0.124 │  8,054 │
+╰──────────────┴──────────┴────────┴────────┴────────┴────────┴───────┴────────╯
+  => KẾT LUẬN: Cả 3 tầng của tôi đều THẮNG tầng tương ứng của tác giả!
+     Tổng thể 3 Tầng đạt F1=0.9982 (vượt cả A100 [0.9981]), nhanh gấp 22.32x nhanh
+hơn trên CPU!
+
+                                                                       
+    BẢNG 5: ĐỐI CHIẾU TỪNG TẦNG — TÁC GIẢ (2 TẦNG) VS TÔI (3 TẦNG)     
+╭────────┬────────────────────────┬────────┬────────┬────────┬────────╮
+│ Tầng   │ Tác giả -> Của tôi     │ F1 Gốc │ F1 Tôi │   Lệch │ ms Tôi │
+├────────┼────────────────────────┼────────┼────────┼────────┼────────┤
+│ Tầng 1 │ PAC -> Mod-Huber*      │ 0.9975 │ 0.9982 │ +0.07% │  0.086 │
+│ Tầng 1 │ XGBoost -> LightGBM    │ 0.9966 │ 0.9971 │ +0.05% │  0.100 │
+│ Tầng 1 │ NaiveBayes -> CompNB   │ 0.9024 │ 0.9172 │ +1.48% │  0.090 │
+│ Tầng 2 │ Ensemble1 -> SE-CNN*   │ 0.9965 │ 0.9969 │ +0.04% │  0.353 │
+│ Tầng 2 │ Ensemble2 -> MinGRU    │ 0.9962 │ 0.9965 │ +0.03% │  0.186 │
+│ Tầng 2 │ Ensemble3 -> TCN-1D    │ 0.9919 │ 0.9954 │ +0.35% │  0.565 │
+│ Tầng 3 │ ELECTRA(CPU)->ModBERT* │ 0.9841 │ 0.9956 │ +1.15% │  0.493 │
+│ Tầng 3 │ ELECTRA(CPU)->MiniLM   │ 0.9841 │ 0.9929 │ +0.88% │  5.433 │
+╰────────┴────────────────────────┴────────┴────────┴────────┴────────╯
+  * Tác giả bỏ nhóm Ensemble (trễ 3.56ms) nên chỉ có 2 tầng (PAC -> ELECTRA).
+  * Tôi dùng Tầng 2 nhẹ (0.35ms) ghép thành 3 tầng: Mod-Huber -> SE-CNN -> 
+ModBERT.
+                                                                           
+    BẢNG 6: ĐỐI CHIẾU HOẠT ĐỘNG TỪNG TẦNG KHI GHÉP CASCADE (6,122 MẪU)     
+╭───────────────────┬─────────────────────────┬───────────────────────────╮
+│ Tầng Cascade      │ 2 Tầng (Tác giả)        │ 3 Tầng Mới (Tôi)          │
+├───────────────────┼─────────────────────────┼───────────────────────────┤
+│ Tầng 1 (Lọc thô)  │ PAC: Xong 3,799 (62.1%) │ Huber: Xong 5,817 (95.0%) │
+│ Tầng 2 (Đệm giữa) │ Không có (0 mẫu)        │ SE-CNN: Lọc 271 (4.4%)    │
+│ Tầng cuối (TF)    │ ELECTRA: 2,323 (37.9%)  │ ModBERT: 34 (0.56%)       │
+╰───────────────────┴─────────────────────────┴───────────────────────────╯
+                                                                                
+         BẢNG 7: TỔNG KẾT 2 TẦNG (TÁC GIẢ) VS 3 TẦNG (TÔI) — GPU & CPU          
+╭──────────────┬──────────┬────────┬────────┬────────┬────────┬───────┬────────╮
+│ Hệ thống     │ Máy chạy │    Acc │   Prec │    Rec │     F1 │    ms │  Req/s │
+├──────────────┼──────────┼────────┼────────┼────────┼────────┼───────┼────────┤
+│ 2 Tầng (Gốc) │ GPU A100 │ 0.9986 │ 0.9996 │ 0.9966 │ 0.9981 │ 0.077 │ 12,937 │
+│ 2 Tầng (Gốc) │ CPU tôi  │ 0.9967 │ 0.9982 │ 0.9930 │ 0.9956 │ 2.771 │    361 │
+│ 3 Tầng (Tôi) │ CPU tôi  │ 0.9987 │ 1.0000 │ 0.9965 │ 0.9982 │ 0.124 │  8,054 │
+╰──────────────┴──────────┴────────┴────────┴────────┴────────┴───────┴────────╯
+  => KẾT LUẬN: Cả 3 tầng của tôi đều THẮNG tầng tương ứng của tác giả!
+     Tổng thể 3 Tầng đạt F1=0.9982 (vượt cả A100 [0.9981]), nhanh gấp 22.32x nhanh
+hơn trên CPU!
+

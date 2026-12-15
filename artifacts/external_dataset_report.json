@@ -1,0 +1,127 @@
+{
+  "dataset_source": "HuggingFace Independent SQLi Corpus (firdhokk/autotrain-data-sql-injection — Disjoint Filtered)",
+  "total_samples": 8761,
+  "normal_samples": 8134,
+  "sqli_samples": 627,
+  "sqli_ratio_pct": 7.16,
+  "overlap_with_sqliv3_payload_pct": 0.0,
+  "overlap_with_sqliv3_cluster_pct": 0.0,
+  "cascade3_routing_external": {
+    "s1_resolved_pct": 92.66,
+    "s2_resolved_pct": 6.67,
+    "s3_forwarded_pct": 0.67
+  },
+  "results": [
+    {
+      "model": "Proposed_3Stage_Cascade",
+      "locked_threshold_from_sqliv3_val": 0.195,
+      "ext_acc": 0.9908,
+      "ext_f1": 0.9383,
+      "ext_precision": 0.898,
+      "ext_recall": 0.9825,
+      "ext_auroc": 0.9961,
+      "ext_auprc": 0.9898,
+      "ext_latency_ms": 0.1833
+    },
+    {
+      "model": "Modified_Huber_Linear",
+      "locked_threshold_from_sqliv3_val": 0.34,
+      "ext_acc": 0.9921,
+      "ext_f1": 0.9467,
+      "ext_precision": 0.9177,
+      "ext_recall": 0.9777,
+      "ext_auroc": 0.9962,
+      "ext_auprc": 0.9895,
+      "ext_latency_ms": 0.0023
+    },
+    {
+      "model": "Logistic_Regression",
+      "locked_threshold_from_sqliv3_val": 0.375,
+      "ext_acc": 0.9942,
+      "ext_f1": 0.9588,
+      "ext_precision": 0.9721,
+      "ext_recall": 0.9458,
+      "ext_auroc": 0.9957,
+      "ext_auprc": 0.9842,
+      "ext_latency_ms": 0.0009
+    },
+    {
+      "model": "LightGBM_GBDT",
+      "locked_threshold_from_sqliv3_val": 0.055,
+      "ext_acc": 0.9821,
+      "ext_f1": 0.8861,
+      "ext_precision": 0.8125,
+      "ext_recall": 0.9745,
+      "ext_auroc": 0.9968,
+      "ext_auprc": 0.9841,
+      "ext_latency_ms": 0.1228
+    },
+    {
+      "model": "SE_TextCNN",
+      "locked_threshold_from_sqliv3_val": 0.215,
+      "ext_acc": 0.991,
+      "ext_f1": 0.9381,
+      "ext_precision": 0.9215,
+      "ext_recall": 0.9553,
+      "ext_auroc": 0.9934,
+      "ext_auprc": 0.9799,
+      "ext_latency_ms": 0.2996
+    },
+    {
+      "model": "TextCNN_CNN",
+      "locked_threshold_from_sqliv3_val": 0.13,
+      "ext_acc": 0.9816,
+      "ext_f1": 0.8824,
+      "ext_precision": 0.814,
+      "ext_recall": 0.9633,
+      "ext_auroc": 0.9859,
+      "ext_auprc": 0.9721,
+      "ext_latency_ms": 0.4163
+    },
+    {
+      "model": "Passive_Aggressive",
+      "locked_threshold_from_sqliv3_val": 0.085,
+      "ext_acc": 0.9809,
+      "ext_f1": 0.8811,
+      "ext_precision": 0.7956,
+      "ext_recall": 0.9872,
+      "ext_auroc": 0.9949,
+      "ext_auprc": 0.9673,
+      "ext_latency_ms": 0.1007
+    },
+    {
+      "model": "MinGRU_2024",
+      "locked_threshold_from_sqliv3_val": 0.27,
+      "ext_acc": 0.9628,
+      "ext_f1": 0.7824,
+      "ext_precision": 0.6728,
+      "ext_recall": 0.9346,
+      "ext_auroc": 0.9824,
+      "ext_auprc": 0.9425,
+      "ext_latency_ms": 0.1342
+    },
+    {
+      "model": "BiLSTM_Imbalanced",
+      "locked_threshold_from_sqliv3_val": 0.175,
+      "ext_acc": 0.514,
+      "ext_f1": 0.223,
+      "ext_precision": 0.1259,
+      "ext_recall": 0.9745,
+      "ext_auroc": 0.96,
+      "ext_auprc": 0.876,
+      "ext_latency_ms": 0.3329
+    },
+    {
+      "model": "ModernBERT_RoPE_2024",
+      "locked_threshold_from_sqliv3_val": 0.06,
+      "ext_acc": 0.9684,
+      "ext_f1": 0.7848,
+      "ext_precision": 0.7652,
+      "ext_recall": 0.8054,
+      "ext_auroc": 0.9722,
+      "ext_auprc": 0.8598,
+      "ext_latency_ms": 0.3703
+    }
+  ],
+  "plot_path": "artifacts\\plots\\rubric_05_external_dataset_eval.png"
+}

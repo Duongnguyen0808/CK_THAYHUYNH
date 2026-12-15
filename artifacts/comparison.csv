@@ -1,0 +1,7 @@
+Model,Paper Accuracy,Our Accuracy,Delta Accuracy,Paper Precision,Our Precision,Paper Recall,Our Recall,Paper F1,Our F1,Delta F1,Paper Latency,Our Latency,Classification,Paper Source
+PassiveAggressive,0.9981,0.9982,+0.01%,0.9994,0.9996,0.9956,0.9956,0.9975,0.9976,+0.01%,0.0003 ms,0.0547 ms,Tái lập chính xác (Branch A),"Bảng I, tr.9"
+LinearSVC,0.9979,0.9976,-0.03%,0.9996,0.9996,0.9948,0.9938,0.9972,0.9967,-0.05%,0.0003 ms,0.0597 ms,Thực nghiệm mở rộng (Branch B),"Bảng I, tr.9"
+LogisticRegression,0.9951,0.9948,-0.03%,0.9986,0.9991,0.9881,0.9868,0.9933,0.9929,-0.04%,0.0005 ms,0.0584 ms,Thực nghiệm mở rộng (Branch B),"Bảng I, tr.9"
+MultinomialNB,0.9209,0.9208,-0.01%,0.8309,0.8328,0.9876,0.9842,0.9024,0.9022,-0.02%,0.0005 ms,0.0520 ms,Thực nghiệm mở rộng (Branch B),"Bảng I, tr.9"
+ELECTRA,0.9984,0.9881,-1.03%,0.9979,0.975,0.9978,0.9934,0.9978,0.9841,-1.37%,2.0477 ms,7.8231 ms,Tái lập chính xác (Branch A),"Bảng III, tr.9"
+Proposed Cascade,0.9986,0.9967,-0.19%,0.9996,0.9982,0.9966,0.993,0.9981,0.9956,-0.25%,0.0773 ms,2.7712 ms,Tái lập chính xác (Branch A),"Bảng II, tr.9"

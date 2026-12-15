@@ -1,0 +1,68 @@
+[
+  {
+    "doi": "10.1016/j.cose.2022.102788",
+    "year": 2022,
+    "authors": ["Riera, T. S.", "Higuera, J. R. B.", "Higuera, J. B."],
+    "title": "A new multi-label dataset for Web attacks CAPEC classification using machine learning techniques",
+    "venue": "Computers & Security",
+    "volume": "120",
+    "page_or_article": "102788",
+    "pdf_label": "Tải PDF miễn phí (Elsevier OA)",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167404822001833"
+  },
+  {
+    "doi": "10.1016/j.cose.2023.103093",
+    "year": 2023,
+    "authors": ["Crespo-Martínez, I. S.", "Campazas-Vega, A.", "Guerrero-Higueras, Á. M."],
+    "title": "SQL injection attack detection in network flow data",
+    "venue": "Computers & Security",
+    "volume": "127",
+    "page_or_article": "103093",
+    "pdf_label": "Tải thẳng PDF (Elsevier OA / ĐH León)",
+    "pdf_url": "https://buleria.unileon.es/bitstream/10612/15468/1/SQL_Injection_Attack_Detection_Network.pdf"
+  },
+  {
+    "doi": "10.1093/cybsec/tyae004",
+    "year": 2024,
+    "authors": ["Kelly, D.", "Glavin, F.", "Barrett, E."],
+    "title": "DoWNet—classification of Denial-of-Wallet attacks on serverless application traffic",
+    "venue": "Journal of Cybersecurity",
+    "volume": "10",
+    "page_or_article": "tyae004",
+    "pdf_label": "Tải thẳng PDF (Oxford Gold OA)",
+    "pdf_url": "https://academic.oup.com/cybersecurity/article-pdf/10/1/tyae004/57071355/tyae004.pdf"
+  },
+  {
+    "doi": "10.1016/j.cose.2025.104714",
+    "year": 2026,
+    "authors": ["MK, A.", "Bala, K.", "Sonti, S."],
+    "title": "An empirical study on the evaluation and enhancement of OWASP CRS (Core Rule Set) in ModSecurity",
+    "venue": "Computers & Security",
+    "volume": "160",
+    "page_or_article": "104714",
+    "pdf_label": "Tải PDF miễn phí (Elsevier OA)",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167404825004031"
+  },
+  {
+    "doi": "10.1016/j.future.2025.108186",
+    "year": 2026,
+    "authors": ["Blefari, F.", "Cosentino, C.", "Pironti, F."],
+    "title": "CyberRAG: An agentic RAG cyber attack classification and reporting tool",
+    "venue": "Future Generation Computer Systems",
+    "volume": "176",
+    "page_or_article": "108186",
+    "pdf_label": "Tải PDF miễn phí (Elsevier OA)",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167739X25004807"
+  },
+  {
+    "doi": "10.1109/CVPR.2018.00745",
+    "year": 2018,
+    "authors": ["Hu, J.", "Shen, L.", "Sun, G."],
+    "title": "Squeeze-and-Excitation Networks",
+    "venue": "2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "volume": "",
+    "page_or_article": "7132-7141",
+    "pdf_label": "Tải thẳng PDF (CVF Open Access)",
+    "pdf_url": "https://openaccess.thecvf.com/content_cvpr_2018/papers/Hu_Squeeze-and-Excitation_Networks_CVPR_2018_paper.pdf"
+  }
+]

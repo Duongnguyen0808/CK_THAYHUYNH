@@ -1,0 +1,111 @@
+{
+  "research_gaps": [
+    "Khoảng trống 1 (Kiến trúc & Độ trễ): Các mô hình Deep Learning/Transformer đơn tầng (LSTM, BERT, CyberRAG) hoặc Cascade 2 tầng cũ đẩy gần 38% lưu lượng lên Transformer 110M tham số, gây nghẽn cổ chai trên CPU.",
+    "Khoảng trống 2 (Quy trình đánh giá chống rò rỉ): Các nghiên cứu trước chia ngẫu nhiên (chưa khử mẫu tương đồng theo khung SQL) và thiếu quy trình chọn - khóa ngưỡng phân loại độc lập trên tập Validation trước khi chấm Test.",
+    "Khoảng trống 3 (Kiểm định thống kê & Khái quát hóa): Thiếu kiểm định Bootstrap ghép cặp (Paired Bootstrap 95% CI) để chứng minh chênh lệch có ý nghĩa thống kê và thiếu kiểm chứng chéo trên bộ dữ liệu độc lập ngoài tập gốc."
+  ],
+  "objectives": [
+    "Mục tiêu 1: Đề xuất kiến trúc Cascade NLP 3 Tầng (Modified-Huber -> SE-TextCNN -> ModernBERT-RoPE) kết hợp hợp nhất xác suất mềm, giải quyết >99% truy vấn ở 2 tầng nhẹ đầu tiên để tăng tốc >20x trên CPU mà vẫn giữ đỉnh F1/AUPRC.",
+    "Mục tiêu 2: Thiết lập quy trình đánh giá nghiêm ngặt 4 bước: (a) Khử trùng & chia phân tầng theo cụm khung SQL chống rò rỉ; (b) Tối ưu & khóa cứng ngưỡng trên Validation; (c) Kiểm định Paired Bootstrap 95% CI với đầy đủ VAL_ACC, TEST_ACC, AUROC, AUPRC, #Params; (d) Kiểm chứng chéo trên tập dữ liệu thứ 2 (CSIC 2010 HTTP)."
+  ],
+  "papers": [
+    {
+      "year": 2016,
+      "authors": "Kar, Panigrahi & Sundararajan (2016)",
+      "short_label": "Kar 2016\n(TokenGraph+SVM)",
+      "title": "SQLiGoT: Detecting SQL injection attacks using graph of tokens and SVM",
+      "venue": "Computers & Security (Elsevier, Vol. 60)",
+      "doi": "10.1016/j.cose.2016.04.005",
+      "doi_verified": true,
+      "method": "Đồ thị Token (SQLiGoT) + SVM",
+      "dataset": "Tập truy vấn SQL thực nghiệm (PHP/MySQL)",
+      "reported_acc_pct": 98.15,
+      "reported_f1_pct": 96.86,
+      "limitations": "Trích xuất đồ thị token thủ công chậm; không khóa ngưỡng độc lập trên Validation."
+    },
+    {
+      "year": 2021,
+      "authors": "Adem Tekerek (2021)",
+      "short_label": "Tekerek 2021\n(CNN 2D)",
+      "title": "A novel architecture for web-based attack detection using convolutional neural network",
+      "venue": "Computers & Security (Elsevier, Vol. 100, 102096)",
+      "doi": "10.1016/j.cose.2020.102096",
+      "doi_verified": true,
+      "method": "Ma trận ký tự HTTP + Mạng tích chập CNN",
+      "dataset": "CSIC 2010v2 HTTP Dataset",
+      "reported_acc_pct": 97.07,
+      "reported_f1_pct": 97.51,
+      "limitations": "CNN đơn tầng thiếu ngữ cảnh xa; thiếu kiểm định thống kê ghép cặp."
+    },
+    {
+      "year": 2022,
+      "authors": "Sureda Riera et al. (2022)",
+      "short_label": "Riera 2022\n(LightGBM/CatBoost)",
+      "title": "A new multi-label dataset for Web attacks CAPEC classification using machine learning techniques",
+      "venue": "Computers & Security (Elsevier, Vol. 120, 102788)",
+      "doi": "10.1016/j.cose.2022.102788",
+      "doi_verified": true,
+      "method": "Đa pha (Multi-phase) + LightGBM / CatBoost",
+      "dataset": "SR-BH 2020 (CAPEC-66 SQLi & Web Attacks)",
+      "reported_acc_pct": 96.4,
+      "reported_f1_pct": 95.8,
+      "limitations": "Mã hóa trung bình ASCII làm mất thứ tự cú pháp SQLi che giấu."
+    },
+    {
+      "year": 2023,
+      "authors": "Crespo-Martínez et al. (2023)",
+      "short_label": "Crespo 2023\n(LogReg/MLP)",
+      "title": "SQL injection attack detection in network flow data",
+      "venue": "Computers & Security (Elsevier, Vol. 127, 103093)",
+      "doi": "10.1016/j.cose.2023.103093",
+      "doi_verified": true,
+      "method": "Logistic Regression, Random Forest, MLP",
+      "dataset": "DOROTHEA SQLi Network Flow Dataset",
+      "reported_acc_pct": 97.3,
+      "reported_f1_pct": 97.1,
+      "limitations": "Chỉ đọc siêu dữ liệu luồng mạng (NetFlow), mù nội dung câu lệnh SQL."
+    },
+    {
+      "year": 2023,
+      "authors": "Tasdemir et al. (2023)",
+      "short_label": "Tasdemir 2023\n(2-Stage PAC+ELECTRA)",
+      "title": "An Investigation of ML Algorithms for High-bandwidth SQLi Detection (Cascaded NLP)",
+      "venue": "IEEE 36th Int. System-on-Chip Conf. (SOCC)",
+      "doi": "10.1109/SOCC58585.2023.10256777",
+      "doi_verified": true,
+      "method": "Cascade 2 Tầng: PAC (Char N-gram) -> ELECTRA",
+      "dataset": "Kaggle SQLiV3 (30,609 mẫu)",
+      "reported_acc_pct": 99.67,
+      "reported_f1_pct": 99.56,
+      "limitations": "Đẩy 37.95% mẫu lên ELECTRA gây nghẽn CPU; chia ngẫu nhiên dễ rò rỉ mẫu tương đồng, thiếu khóa ngưỡng Val & Bootstrap CI."
+    },
+    {
+      "year": 2025,
+      "authors": "Fathi, Barakat & Rezk (2025)",
+      "short_label": "Fathi 2025\n(Deep LSTM)",
+      "title": "An effective SQL injection detection model using LSTM for imbalanced datasets",
+      "venue": "Computers & Security (Elsevier, Vol. 153, 104391)",
+      "doi": "10.1016/j.cose.2025.104391",
+      "doi_verified": true,
+      "method": "Mạng học sâu tuần tự LSTM xử lý lệch nhãn",
+      "dataset": "Kaggle Imbalanced SQL Injection Dataset",
+      "reported_acc_pct": 99.25,
+      "reported_f1_pct": 99.18,
+      "limitations": "Chạy tuần tự LSTM trên 100% truy vấn gây trễ cao; không kiểm thử chéo tập ngoài."
+    },
+    {
+      "year": 2025,
+      "authors": "Blefari, Cosentino & Pironti (2025)",
+      "short_label": "Blefari 2025\n(CyberRAG BERT)",
+      "title": "CyberRAG: An agentic RAG cyber attack classification and reporting tool",
+      "venue": "Future Generation Computer Systems (Vol. 176, 108186)",
+      "doi": "10.1016/j.future.2025.108186",
+      "doi_verified": true,
+      "method": "Fine-tuned BERT/RoBERTa + Agentic RAG",
+      "dataset": "Web Attack Payloads (SQLi, XSS, SSTI)",
+      "reported_acc_pct": 94.92,
+      "reported_f1_pct": 94.8,
+      "limitations": "Phụ thuộc Transformer + LLM nặng, không đáp ứng thời gian thực trên CPU."
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+
+================================================================================
+   KIỂM THỬ TRỰC TIẾP PAYLOAD TRÊN TERMINAL VỚI CÁC MÔ HÌNH ĐÃ HUẤN LUYỆN
+================================================================================
+
+[Test #1] Payload: "SELECT * FROM users WHERE username = 'admin' AND password = '123'"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+
+================================================================================
+   KIỂM THỬ TRỰC TIẾP PAYLOAD TRÊN TERMINAL VỚI CÁC MÔ HÌNH ĐÃ HUẤN LUYỆN
+================================================================================
+
+[Test #1] Payload: "SELECT * FROM users WHERE username = 'admin' AND password = '123'"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0219               | 10.2121     
+logistic_regression       | Normal (0)      | -0.1892              | 0.6618      
+linear_svc                | Normal (0)      | -0.0687              | 0.6269      
+passive_aggressive        | Normal (0)      | -0.1114              | 0.5008      
+pac_stage1                | SQL INJECTION (1) | 0.5819               | 0.4849      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 3.3912      
+Cascaded NLP (2 Stages)   | Normal (0) [Lọc bởi Tầng 2] | S2 score: -0.0687    | 1.3232      
+---------------------------------------------------------------------------
+
+[Test #2] Payload: "admin' OR '1'='1' --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | SQL INJECTION (1) | 0.9765               | 0.6770      
+logistic_regression       | SQL INJECTION (1) | 3.3942               | 0.4566      
+linear_svc                | SQL INJECTION (1) | 2.0133               | 0.4239      
+passive_aggressive        | SQL INJECTION (1) | 3.7712               | 0.4363      
+pac_stage1                | SQL INJECTION (1) | 2.4470               | 0.4066      
+TextCNN (Deep Learning)   | SQL INJECTION (1) | 0.9998               | 0.6499      
+Cascaded NLP (2 Stages)   | SQL INJECTION (1) [Tầng 2] | S2 score: 2.0133     | 0.9302      
+---------------------------------------------------------------------------
+
+[Test #3] Payload: "1 UNION SELECT username, password FROM users --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0317               | 0.6901      
+logistic_regression       | Normal (0)      | -0.2846              | 0.4712      
+linear_svc                | SQL INJECTION (1) | 0.1013               | 0.4446      
+passive_aggressive        | SQL INJECTION (1) | 0.2665               | 0.4765      
+pac_stage1                | SQL INJECTION (1) | 0.7500               | 0.4398      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 0.9023      
+Cascaded NLP (2 Stages)   | SQL INJECTION (1) [Tầng 2] | S2 score: 0.1013     | 1.1162      
+---------------------------------------------------------------------------
+
+[Test #4] Payload: "<script>alert('XSS')</script>"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0607               | 0.6796      
+logistic_regression       | Normal (0)      | -3.3727              | 0.4560      
+linear_svc                | Normal (0)      | -0.6553              | 0.4231      
+passive_aggressive        | Normal (0)      | -0.6446              | 0.4352      
+pac_stage1                | Normal (0)      | -0.3253              | 0.4127      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0230               | 0.7190      
+Cascaded NLP (2 Stages)   | Normal (0) [Tầng 1] | Bỏ qua Tầng 2        | 0.5094      
+---------------------------------------------------------------------------
+
+[Test #5] Payload: "GET /api/v1/products?category=electronics&sort=asc HTTP/1.1"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0006               | 0.7599      
+logistic_regression       | Normal (0)      | -4.5509              | 0.5315      
+linear_svc                | Normal (0)      | -0.7182              | 0.5020      
+passive_aggressive        | Normal (0)      | -0.5189              | 0.5237      
+pac_stage1                | Normal (0)      | -0.3849              | 0.4450      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 0.7673      
+Cascaded NLP (2 Stages)   | Normal (0) [Tầng 1] | Bỏ qua Tầng 2        | 0.6268      
+---------------------------------------------------------------------------
+
+[Test #6] Payload: "'; DROP TABLE accounts; --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0192               | 0.7373      
+logistic_regression       | Normal (0)      | -2.3216              | 0.4366      
+linear_svc                | Normal (0)      | -0.7925              | 0.4336      
+passive_aggressive        | Normal (0)      | -1.1646              | 0.4156      
+pac_stage1                | Normal (0)      | -0.3065              | 0.4094      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 0.7109      
+Cascaded NLP (2 Stages)   | Normal (0) [Tầng 1] | Bỏ qua Tầng 2        | 0.5614      
+---------------------------------------------------------------------------
+
+================================================================================
+   KIỂM THỬ TRỰC TIẾP PAYLOAD TRÊN TERMINAL VỚI CÁC MÔ HÌNH ĐÃ HUẤN LUYỆN
+================================================================================
+
+[Test #1] Payload: "' UNION SELECT null, null --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | SQL INJECTION (1) | 0.9764               | 10.6810     
+logistic_regression       | SQL INJECTION (1) | 3.4081               | 0.6895      
+linear_svc                | SQL INJECTION (1) | 1.2716               | 0.6031      
+passive_aggressive        | SQL INJECTION (1) | 1.9414               | 0.5179      
+pac_stage1                | SQL INJECTION (1) | 1.6356               | 0.4497      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0044               | 3.0900      
+Cascaded NLP (2 Stages)   | SQL INJECTION (1) [Tầng 2] | S2 score: 1.2716     | 1.1229      
+---------------------------------------------------------------------------
+
+================================================================================
+   KIỂM THỬ TRỰC TIẾP PAYLOAD TRÊN TERMINAL VỚI CÁC MÔ HÌNH ĐÃ HUẤN LUYỆN
+================================================================================
+
+[Test #1] Payload: "SELECT * FROM users WHERE username = 'admin' AND password = '123'"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0219               | 1.2767      
+logistic_regression       | Normal (0)      | -0.1892              | 0.6271      
+linear_svc                | Normal (0)      | -0.0687              | 0.5104      
+passive_aggressive        | Normal (0)      | -0.1114              | 0.4806      
+pac_stage1                | SQL INJECTION (1) | 0.5819               | 0.4815      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 1.4042      
+Cascaded NLP (2 Stages)   | Normal (0) [Lọc bởi Tầng 2] | S2 score: -0.0687    | 1.0559      
+---------------------------------------------------------------------------
+
+[Test #2] Payload: "admin' OR '1'='1' --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | SQL INJECTION (1) | 0.9765               | 0.7026      
+logistic_regression       | SQL INJECTION (1) | 3.3942               | 0.4444      
+linear_svc                | SQL INJECTION (1) | 2.0133               | 0.4980      
+passive_aggressive        | SQL INJECTION (1) | 3.7712               | 0.4382      
+pac_stage1                | SQL INJECTION (1) | 2.4470               | 0.4376      
+TextCNN (Deep Learning)   | SQL INJECTION (1) | 1.0000               | 0.7341      
+Cascaded NLP (2 Stages)   | SQL INJECTION (1) [Tầng 2] | S2 score: 2.0133     | 0.9680      
+---------------------------------------------------------------------------
+
+[Test #3] Payload: "1 UNION SELECT username, password FROM users --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0317               | 0.7302      
+logistic_regression       | Normal (0)      | -0.2846              | 0.5609      
+linear_svc                | SQL INJECTION (1) | 0.1013               | 0.4882      
+passive_aggressive        | SQL INJECTION (1) | 0.2665               | 0.4804      
+pac_stage1                | SQL INJECTION (1) | 0.7500               | 0.7488      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 0.9859      
+Cascaded NLP (2 Stages)   | SQL INJECTION (1) [Tầng 2] | S2 score: 0.1013     | 1.2741      
+---------------------------------------------------------------------------
+
+[Test #4] Payload: "<script>alert('XSS')</script>"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0607               | 0.8610      
+logistic_regression       | Normal (0)      | -3.3727              | 0.6093      
+linear_svc                | Normal (0)      | -0.6553              | 0.5811      
+passive_aggressive        | Normal (0)      | -0.6446              | 0.5419      
+pac_stage1                | Normal (0)      | -0.3253              | 0.5101      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0583               | 0.9246      
+Cascaded NLP (2 Stages)   | Normal (0) [Tầng 1] | Bỏ qua Tầng 2        | 0.6457      
+---------------------------------------------------------------------------
+
+[Test #5] Payload: "GET /api/v1/products?category=electronics&sort=asc HTTP/1.1"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0006               | 0.9501      
+logistic_regression       | Normal (0)      | -4.5509              | 0.6653      
+linear_svc                | Normal (0)      | -0.7182              | 0.6131      
+passive_aggressive        | Normal (0)      | -0.5189              | 0.6078      
+pac_stage1                | Normal (0)      | -0.3849              | 0.5796      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0002               | 0.7463      
+Cascaded NLP (2 Stages)   | Normal (0) [Tầng 1] | Bỏ qua Tầng 2        | 0.5862      
+---------------------------------------------------------------------------
+
+[Test #6] Payload: "'; DROP TABLE accounts; --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0192               | 0.7047      
+logistic_regression       | Normal (0)      | -2.3216              | 0.4771      
+linear_svc                | Normal (0)      | -0.7925              | 0.4408      
+passive_aggressive        | Normal (0)      | -1.1646              | 0.5859      
+pac_stage1                | Normal (0)      | -0.3065              | 0.4384      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0004               | 0.8382      
+Cascaded NLP (2 Stages)   | Normal (0) [Tầng 1] | Bỏ qua Tầng 2        | 0.5513      
+---------------------------------------------------------------------------
+
+============================================================
+7. CHẠY BỘ KIỂM THỬ TỰ ĐỘNG (PYTEST)
+============================================================
+
+[SUCCESS] TOÀN BỘ QUY TRÌNH TÁI LẬP VÀ THỰC NGHIỆM ĐÃ HOÀN TẤT THÀNH CÔNG TRÊN TERMINAL!
+
+================================================================================
+   KIỂM THỬ TRỰC TIẾP PAYLOAD TRÊN TERMINAL VỚI CÁC MÔ HÌNH ĐÃ HUẤN LUYỆN
+================================================================================
+
+[Test #1] Payload: "SELECT * FROM users WHERE username = 'admin' AND password = '123'"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0219               | 1.2715      
+logistic_regression       | Normal (0)      | -0.1892              | 0.7771      
+linear_svc                | Normal (0)      | -0.0687              | 0.6630      
+passive_aggressive        | Normal (0)      | -0.1114              | 0.5912      
+pac_stage1                | SQL INJECTION (1) | 0.5819               | 0.6051      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 6.7263      
+Cascaded NLP (2 Stages)   | Normal (0) [Lọc bởi Tầng 2] | S2 score: -0.0687    | 2.5435      
+---------------------------------------------------------------------------
+
+[Test #2] Payload: "admin' OR '1'='1' --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | SQL INJECTION (1) | 0.9765               | 1.7313      
+logistic_regression       | SQL INJECTION (1) | 3.3942               | 0.7927      
+linear_svc                | SQL INJECTION (1) | 2.0133               | 0.7074      
+passive_aggressive        | SQL INJECTION (1) | 3.7712               | 0.9783      
+pac_stage1                | SQL INJECTION (1) | 2.4470               | 0.8317      
+TextCNN (Deep Learning)   | SQL INJECTION (1) | 0.9998               | 1.1865      
+Cascaded NLP (2 Stages)   | SQL INJECTION (1) [Tầng 2] | S2 score: 2.0133     | 1.5917      
+---------------------------------------------------------------------------
+
+[Test #3] Payload: "1 UNION SELECT username, password FROM users --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0317               | 1.5765      
+logistic_regression       | Normal (0)      | -0.2846              | 0.8360      
+linear_svc                | SQL INJECTION (1) | 0.1013               | 0.9515      
+passive_aggressive        | SQL INJECTION (1) | 0.2665               | 0.8713      
+pac_stage1                | SQL INJECTION (1) | 0.7500               | 0.8642      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 1.1542      
+Cascaded NLP (2 Stages)   | SQL INJECTION (1) [Tầng 2] | S2 score: 0.1013     | 1.7262      
+---------------------------------------------------------------------------
+
+[Test #4] Payload: "<script>alert('XSS')</script>"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0607               | 1.5938      
+logistic_regression       | Normal (0)      | -3.3727              | 0.9875      
+linear_svc                | Normal (0)      | -0.6553              | 0.7537      
+passive_aggressive        | Normal (0)      | -0.6446              | 0.9159      
+pac_stage1                | Normal (0)      | -0.3253              | 0.7229      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0230               | 1.1200      
+Cascaded NLP (2 Stages)   | Normal (0) [Tầng 1] | Bỏ qua Tầng 2        | 1.0066      
+---------------------------------------------------------------------------
+
+[Test #5] Payload: "GET /api/v1/products?category=electronics&sort=asc HTTP/1.1"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0006               | 1.5776      
+logistic_regression       | Normal (0)      | -4.5509              | 1.1853      
+linear_svc                | Normal (0)      | -0.7182              | 1.0048      
+passive_aggressive        | Normal (0)      | -0.5189              | 1.2451      
+pac_stage1                | Normal (0)      | -0.3849              | 0.9604      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 0.9867      
+Cascaded NLP (2 Stages)   | Normal (0) [Tầng 1] | Bỏ qua Tầng 2        | 0.9852      
+---------------------------------------------------------------------------
+
+[Test #6] Payload: "'; DROP TABLE accounts; --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0192               | 1.3560      
+logistic_regression       | Normal (0)      | -2.3216              | 0.8859      
+linear_svc                | Normal (0)      | -0.7925              | 1.1574      
+passive_aggressive        | Normal (0)      | -1.1646              | 0.5985      
+pac_stage1                | Normal (0)      | -0.3065              | 0.8525      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 1.0900      
+Cascaded NLP (2 Stages)   | Normal (0) [Tầng 1] | Bỏ qua Tầng 2        | 0.9700      
+---------------------------------------------------------------------------
+
+============================================================
+7. CHẠY BỘ KIỂM THỬ TỰ ĐỘNG (PYTEST)
+============================================================
+
+[SUCCESS] TOÀN BỘ QUY TRÌNH TÁI LẬP VÀ THỰC NGHIỆM ĐÃ HOÀN TẤT THÀNH CÔNG TRÊN TERMINAL!
+
+================================================================================
+   KIỂM THỬ TRỰC TIẾP PAYLOAD TRÊN TERMINAL VỚI CÁC MÔ HÌNH ĐÃ HUẤN LUYỆN
+================================================================================
+
+[Test #1] Payload: "SELECT * FROM users WHERE username = 'admin' AND password = '123'"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0219               | 1.2055      
+logistic_regression       | Normal (0)      | -0.1892              | 0.7674      
+linear_svc                | Normal (0)      | -0.0687              | 0.5268      
+passive_aggressive        | Normal (0)      | -0.1114              | 0.6575      
+pac_stage1                | SQL INJECTION (1) | 0.5819               | 0.7222      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 7.0422      
+ELECTRA (Transformer)     | Normal (0)      | 0.0016               | 15.4392     
+Cascaded NLP (2 Stages)   | Normal (0) [Lọc bởi Tầng 2] | ELECTRA prob: 0.0016 | 13.2088     
+---------------------------------------------------------------------------
+
+[Test #2] Payload: "admin' OR '1'='1' --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | SQL INJECTION (1) | 0.9765               | 1.2803      
+logistic_regression       | SQL INJECTION (1) | 3.3942               | 0.6804      
+linear_svc                | SQL INJECTION (1) | 2.0133               | 0.6683      
+passive_aggressive        | SQL INJECTION (1) | 3.7712               | 0.6166      
+pac_stage1                | SQL INJECTION (1) | 2.4470               | 0.5369      
+TextCNN (Deep Learning)   | SQL INJECTION (1) | 0.9949               | 0.9110      
+ELECTRA (Transformer)     | SQL INJECTION (1) | 0.9982               | 13.3390     
+Cascaded NLP (2 Stages)   | SQL INJECTION (1) [Tầng 2] | ELECTRA prob: 0.9982 | 10.2908     
+---------------------------------------------------------------------------
+
+[Test #3] Payload: "1 UNION SELECT username, password FROM users --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0317               | 1.5098      
+logistic_regression       | Normal (0)      | -0.2846              | 0.7360      
+linear_svc                | SQL INJECTION (1) | 0.1013               | 0.6150      
+passive_aggressive        | SQL INJECTION (1) | 0.2665               | 0.5818      
+pac_stage1                | SQL INJECTION (1) | 0.7500               | 0.6142      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 0.9668      
+ELECTRA (Transformer)     | SQL INJECTION (1) | 0.9968               | 10.1556     
+Cascaded NLP (2 Stages)   | SQL INJECTION (1) [Tầng 2] | ELECTRA prob: 0.9968 | 9.7423      
+---------------------------------------------------------------------------
+
+[Test #4] Payload: "<script>alert('XSS')</script>"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0607               | 1.7276      
+logistic_regression       | Normal (0)      | -3.3727              | 0.7290      
+linear_svc                | Normal (0)      | -0.6553              | 0.6125      
+passive_aggressive        | Normal (0)      | -0.6446              | 0.5771      
+pac_stage1                | Normal (0)      | -0.3253              | 0.5463      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0283               | 1.0634      
+ELECTRA (Transformer)     | SQL INJECTION (1) | 0.9410               | 10.5524     
+Cascaded NLP (2 Stages)   | Normal (0) [Tầng 1] | Bỏ qua Tầng 2        | 0.8610      
+---------------------------------------------------------------------------
+
+[Test #5] Payload: "GET /api/v1/products?category=electronics&sort=asc HTTP/1.1"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0006               | 1.2978      
+logistic_regression       | Normal (0)      | -4.5509              | 1.2205      
+linear_svc                | Normal (0)      | -0.7182              | 0.6261      
+passive_aggressive        | Normal (0)      | -0.5189              | 0.8580      
+pac_stage1                | Normal (0)      | -0.3849              | 0.6963      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 1.1810      
+ELECTRA (Transformer)     | Normal (0)      | 0.0031               | 14.5290     
+Cascaded NLP (2 Stages)   | Normal (0) [Tầng 1] | Bỏ qua Tầng 2        | 1.0747      
+---------------------------------------------------------------------------
+
+[Test #6] Payload: "'; DROP TABLE accounts; --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | Normal (0)      | 0.0192               | 1.1484      
+logistic_regression       | Normal (0)      | -2.3216              | 0.7422      
+linear_svc                | Normal (0)      | -0.7925              | 0.6082      
+passive_aggressive        | Normal (0)      | -1.1646              | 0.5537      
+pac_stage1                | Normal (0)      | -0.3065              | 0.6001      
+TextCNN (Deep Learning)   | Normal (0)      | 0.0000               | 1.4367      
+ELECTRA (Transformer)     | SQL INJECTION (1) | 0.9953               | 10.6918     
+Cascaded NLP (2 Stages)   | Normal (0) [Tầng 1] | Bỏ qua Tầng 2        | 0.8399      
+---------------------------------------------------------------------------
+
+============================================================
+7. CHẠY BỘ KIỂM THỬ TỰ ĐỘNG (PYTEST)
+============================================================
+.......                                                                  [100%]
+============================== warnings summary ===============================
+..\..\AppData\Local\Programs\Python\Python313\Lib\site-packages\_pytest\config\__init__.py:1507
+  C:\Users\duong\AppData\Local\Programs\Python\Python313\Lib\site-packages\_pytest\config\__init__.py:1507: PytestAssertRewriteWarning: Module already imported so cannot be rewritten; anyio
+    self._mark_plugins_for_rewrite(hook, disable_autoload)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+7 passed, 1 warning in 0.32s
+
+[SUCCESS] TOÀN BỘ QUY TRÌNH TÁI LẬP VÀ THỰC NGHIỆM ĐÃ HOÀN TẤT THÀNH CÔNG TRÊN TERMINAL!
+
+================================================================================
+   KIỂM THỬ TRỰC TIẾP PAYLOAD TRÊN TERMINAL VỚI CÁC MÔ HÌNH ĐÃ HUẤN LUYỆN
+================================================================================
+
+[Test #1] Payload: "admin' OR '1'='1' --"
+---------------------------------------------------------------------------
+Mô hình                   | Dự đoán         | Xác suất / Score     | Thời gian (ms)
+---------------------------------------------------------------------------
+naive_bayes               | SQL INJECTION (1) | 0.9849               | 24.1414     
+logistic_regression       | SQL INJECTION (1) | 3.6412               | 0.7756      
+linear_svc                | SQL INJECTION (1) | 1.8689               | 0.6171      
+passive_aggressive        | SQL INJECTION (1) | 3.1544               | 0.6392      
+pac_stage1                | SQL INJECTION (1) | 2.4360               | 0.7257      
+TextCNN (Deep Learning)   | SQL INJECTION (1) | 0.9999               | 54.0544     
+Cascaded NLP (2 Stages)   | SQL INJECTION (1) [Tầng 2] | S2 score: 1.8689     | 2.3546      
+---------------------------------------------------------------------------
